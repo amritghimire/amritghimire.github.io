@@ -1,186 +1,112 @@
+It’s the 20th of the month, and you’ve spent Rs 7,500 on groceries. Is that about right? It depends on how much you usually spend, how many shopping trips you have left and whether you’ve already bought the big bag of rice that lasts all month.
 
+A budget gives you a number to compare with your spending while you still have time to make decisions. In Finrup, you set that number on a category. Each time you record a purchase in that category, it counts toward the same limit.
 
-Effective budgeting is the foundation of financial discipline. It doesn't have to be complicated or restrictive—it should simply help you understand where your money goes and alert you when spending patterns change. By analyzing your expenses and income over time, you can identify how your finances are distributed across different categories. Finrup's budgeting features make this process intuitive and actionable.
+## Start with the purchases you already record
 
-## Why Budgeting Matters
+Open **Budgets** and choose **Spending**. Look through the last few months for a category you use regularly. If your food shopping is split between Groceries and Household, decide which purchases you want to track together before setting a limit. You can start with a single category and leave the others without limits.
 
-Before diving into the features, let's understand why budgeting is essential:
+Now think about a less frequent expense, like a flight. You might buy tickets twice a year, so a monthly comparison tells you very little about whether you’re on track for the year. In [Finrup 3.0](/tech/finrup-3/), you can follow monthly groceries and yearly travel in the same list.
 
-- **Financial awareness**: See exactly where your money goes each month
-- **Spending control**: Identify areas where you're overspending
-- **Goal achievement**: Allocate funds toward your financial objectives
-- **Trend detection**: Spot changes in spending patterns before they become problems
-- **Informed decisions**: Make budget adjustments based on actual data, not guesswork
+## Set up two categories
 
-## Overview: Visualize Your Financial Patterns
+1. Open Budgets and choose Groceries. If you use a different name for food shopping, use the category you already assign to those purchases.
+2. Choose **Every month**, enter 10,000 as the amount in rupees and save.
+3. Open Travel, choose **Every year**, enter 60,000 and save.
+4. Return to the list. Check the period beside each category before comparing the amounts.
 
-The **Overview** section is your financial dashboard, providing at-a-glance insights into your spending and income patterns.
+## Read the numbers after a purchase
 
-### Key Features
+Say you’ve already spent Rs 7,500 on groceries this month. [Record a grocery purchase](/tech/finrup-expense-tracking-guide/) for Rs 850. You’ve now used Rs 8,350 of Rs 10,000, leaving Rs 1,650.
 
-**Multi-Currency Support**:
-- View charts for each currency separately
-- Perfect for managing international finances or multiple accounts
-- See spending patterns across different currencies independently
+If the number looks off, check the transaction date and category first. A supermarket purchase filed under Household won’t appear under Groceries. If you have both a receipt and a bank message, check whether you entered the same purchase twice.
 
-**Flexible Time Periods**:
-- **Monthly view**: Track month-to-month trends and seasonal variations
-- **Yearly view**: Get a big-picture perspective of your annual financial patterns
-- Switch between periods instantly to analyze different timeframes
+## Choose a period that fits the question
 
-**Transaction Type Filtering**:
-- Filter by **Income** to see earning patterns
-- Filter by **Expenses** to analyze spending habits
-- Compare income vs. expenses side-by-side
+For groceries, ask how much you want available until next month. Look at recent months in the category’s spending history. Remember that the current month may still be in progress.
 
-**Category Breakdown**:
-- Visual percentage distribution for each category
-- See at a glance which categories consume the most of your budget
-- Identify spending imbalances quickly
+For travel, ask how much you want to spend across the whole year. A Rs 60,000 annual limit averages Rs 5,000 a month. Booking a Rs 12,000 flight in January uses a fifth of the annual budget and leaves Rs 48,000 for the rest of the year.
 
-**How It Helps**: The Overview section transforms raw transaction data into actionable insights. Instead of scrolling through hundreds of transactions, you can immediately see if dining out is consuming 40% of your budget or if your savings rate is improving month-over-month.
+## Suggested budgets
 
-## Settings: Create and Manage Your Budgets
+### How Finrup calculates a suggestion
 
-The **Settings** section is where you take control of your financial planning by creating and managing budgets.
+Finrup groups transactions by category and adds up each month’s spending. It needs at least three months of data for a category before it can calculate a suggestion. It checks for unusually high or low months and compares a typical month with a weighted average that gives recent purchases more influence.
 
-### Creating Budgets
+That distinction matters if your grocery bill has been creeping up. An average from last year might feel too low now, while a single expensive month during a festival might make your usual spending look higher than it is.
 
-**Flexible Budget Structure**:
-- Create budgets for individual categories
-- Set budgets per currency (essential for multi-currency users)
-- Adjust budgets monthly or keep them consistent
+### When suggestions help
 
-**Informed Budget Allocation**:
-- See **amount used so far** in the selected month before setting a budget
-- Review historical spending to set realistic limits
-- Avoid the common mistake of setting budgets too low or too high
+- **Your first budget.** If you’ve been tracking expenses for a while, you can start with what a normal month actually costs.
+- **Irregular income.** A freelancer can compare a typical month’s expenses with a quieter month’s earnings. The suggestion reflects past purchases and can’t predict when a client will pay.
+- **Several categories.** Review suggested amounts for regular purchases together. Give occasional costs, such as annual insurance, a separate look before choosing a period.
 
-**Multi-Currency Budgeting**:
-- Set separate budgets for each currency
-- Perfect for expats, digital nomads, or international businesses
-- Track spending limits across different monetary systems
+### How to adjust a suggestion
 
-**How It Helps**: Instead of guessing how much to allocate for groceries or entertainment, you can see your actual spending patterns first. This data-driven approach prevents the frustration of budgets that are too restrictive or too lenient.
+In the Budgets menu, choose **Suggest limits from history**. Open a category to set or adjust its limit. If you see **Use suggested**, tap it to fill in a starting amount based on past spending. Check the period before saving. A monthly suggestion of Rs 10,000 becomes Rs 120,000 when shown for a year. You can edit the amount if your plans have changed.
 
-### Budget Management Best Practices
+You can also remove a limit without deleting the purchases in that category. The history stays available if you decide to set a new amount later.
 
-1. **Review Before Setting**: Check your current month's spending before creating a new budget
-2. **Start Conservative**: Set budgets slightly below your average spending to encourage savings
-3. **Adjust Regularly**: Update budgets as your financial situation changes
-4. **Currency-Specific**: Remember that budgets are currency-specific—set appropriate limits for each
+Suppose Finrup suggests Rs 4,000 for eating out. You want to put Rs 500 of that toward a trip each month. Enter Rs 3,500, then check after a few weeks whether that change fits your routine.
 
-## Suggested Budget: AI-Powered Recommendations
+## A complete budgeting workflow
 
-One of Finrup's most powerful features is the **Suggested Budget** functionality, which uses your transaction history to provide intelligent budget recommendations.
+### 1. Look back at a full month
 
-### How It Works
+Start in Overview. Find the categories where you spent the most, then open their history. Pick one regular expense and one occasional expense. In our example, those are Groceries and Travel.
 
-**Transaction Analysis**:
-- Finrup analyzes your historical transactions
-- Identifies spending patterns and trends across categories
-- Calculates average spending for each category over time
+### 2. Compare suggestions with your plans
 
-**Trend Detection**:
-- Recognizes recurring expenses
-- Accounts for seasonal variations
-- Identifies stable spending patterns vs. irregular expenses
+Review the suggested amounts alongside any changes you already know about. If a family member is staying with you next month, allow for extra groceries. If a category has too little history, use a recent receipt or bill to estimate the first limit.
 
-**Smart Suggestions**:
-- Provides suggested budget amounts based on your actual spending
-- Only appears when you have enough transaction history to establish trends
-- Updates as you add more transactions
+### 3. Set the limits and check the first entry
 
-### When Suggestions Appear
+Save Groceries at Rs 10,000 every month and Travel at Rs 60,000 every year. Check the currency on each. After your next purchase, confirm that the right row changed. This catches a misplaced category early.
 
-The suggested budget feature activates when:
-- You have sufficient transaction history (typically 2-3 months of data)
-- There are clear spending patterns in a category
-- The system can identify reliable trends
+### 4. Review the budget before the month ends
 
-**How It Helps**: Setting budgets can be overwhelming, especially when you're new to budgeting or have complex financial situations. Suggested budgets eliminate the guesswork by using your actual spending data to recommend realistic limits. This feature is particularly valuable for:
-- First-time budgeters who don't know where to start
-- People with irregular income who need flexible budgets
-- Users tracking multiple categories who want quick setup
-- Anyone who wants data-driven budget recommendations
+With Rs 1,650 left for groceries, check what’s still on your shopping list. If you expect two more trips at Rs 1,000 each, you’re likely to finish Rs 350 over your limit. The useful question is what changed.
 
-### Making the Most of Suggested Budgets
+Look back through the category’s transactions. A one-off purchase for a family gathering might explain the difference. If the same basket of groceries has cost more for three months running, you may want to update next month’s limit. You can use the month controls to compare earlier months and return to the current one when you’re finished.
 
-1. **Review Suggestions**: Don't blindly accept—review each suggestion against your financial goals
-2. **Adjust as Needed**: Use suggestions as a starting point, then adjust based on your objectives
-3. **Regular Updates**: As you add more transactions, suggestions become more accurate
-4. **Goal Alignment**: Compare suggestions to your financial goals—if dining out is suggested at $500/month but you want to save more, set it lower
+## Track income alongside spending
 
-## Putting It All Together: A Complete Budgeting Workflow
+Switch to **Income** to set a target for a category such as Freelance work. Suppose you set a monthly target of Rs 50,000 and have recorded payments of Rs 20,000 and Rs 15,000. You’ve received Rs 35,000 and have Rs 15,000 to go. An invoice that hasn’t been paid yet won’t appear unless you’ve entered it as income.
 
-Here's how to use Finrup's budgeting features effectively:
+## Privacy and backups
 
-**Step 1: Analyze Your Current Spending**
-- Go to **Overview** and review your spending patterns
-- Identify categories where you're spending the most
-- Note any concerning trends or unexpected expenses
+Finrup calculates suggestions on your device using the transactions you’ve recorded. If you use iCloud sync, your budget data syncs through your private iCloud account. Finrup’s full backup includes budget records in `budget.csv`.
 
-**Step 2: Review Suggested Budgets**
-- Navigate to **Settings** and check suggested budget amounts
-- Review each suggestion against your financial goals
-- Note which categories need adjustment
+## Frequently asked questions
 
-**Step 3: Set Your Budgets**
-- Create budgets for each category
-- Use suggested amounts as a baseline
-- Adjust based on your financial objectives
-- Set different budgets for different currencies if applicable
+### Does unused money roll over?
 
-**Step 4: Monitor and Adjust**
-- Regularly check the Overview to see how you're tracking
-- Review amount used vs. budget in Settings
-- Adjust budgets monthly based on actual spending and goals
+A monthly category counts spending in the selected month. If you finish with Rs 1,650 left on a Rs 10,000 monthly limit, next month starts with Rs 10,000. A yearly category continues counting purchases across months within that year.
 
-## Privacy and Your Budget Data
+### Can I track groceries paid from different accounts?
 
-All budgeting features in Finrup respect your privacy:
-- Budget data syncs via iCloud (developer cannot access)
-- No data sharing with third parties
-- Your financial patterns stay private
-- Completely free with all budgeting features included
+Yes. Choose Groceries when you pay with cash and when you pay by card. Both purchases count toward the category limit in that profile.
 
-## Frequently Asked Questions
+### What if I don’t see a suggestion?
 
-**Q: How many budgets can I create?**
-A: You can create unlimited budgets for any category and currency combination.
+Set an amount manually. Once you have transactions across at least three months for that category, run **Suggest limits from history** again.
 
-**Q: Do budgets roll over to the next month?**
-A: Budgets reset monthly, but you can review historical spending to set appropriate limits for the next month.
+### Why didn’t my cash withdrawal change the budget?
 
-**Q: Can I set different budgets for different accounts?**
-A: Budgets are category-based, not account-based. This gives you flexibility to track spending across all accounts for each category.
+A transfer from Bank to Cash moves money between accounts. Finrup excludes transfers from the budget. When you spend Rs 500 of that cash on groceries, record the purchase as an expense. Only the Rs 500 counts toward Groceries.
 
-**Q: What if I don't have enough transaction history for suggestions?**
-A: Start by reviewing your Overview section to see current spending patterns, then set budgets manually. Suggestions will appear as you add more transactions.
+### Why is a foreign currency purchase missing from the total?
 
-**Q: Can I export my budget data?**
-A: Budget information is included when you export your financial data from Finrup.
+Look for an amount marked **not counted**. When a conversion rate is missing, Finrup can’t include that amount in the displayed currency. Add the rate and check the total again. The [multi-currency guide](/tech/multi-currency-money-management/) covers accounts in different currencies.
 
-## Conclusion
+### Do I need to set a limit for every category?
 
-Finrup's budgeting features transform financial planning from guesswork into data-driven decision making. The Overview section provides instant insights, Settings gives you control, and Suggested Budgets eliminate the initial setup barrier.
+No. Try one monthly limit and one yearly limit for a few weeks. When you find yourself repeatedly checking another category, that’s a good candidate for the next budget.
 
-Whether you're creating your first budget or optimizing an existing one, these features work together to help you understand your finances, set realistic goals, and track your progress toward financial success.
+## Related articles
 
-**Ready to start budgeting with Finrup?**
+- [Budgeting tips for building a routine](/tech/budgeting-tips-2025/)
+- [A weekend in Pokhara with Finrup 3.0](/tech/finrup-3-features/)
+- [Record purchases with Siri](/tech/finrup-siri-workflows/)
 
-Download Finrup today:
-- [Get Finrup on App Store](https://apps.apple.com/in/app/finrup/id6752817572) - Completely free on iPhone, iPad, Mac, and Vision Pro
-
-Take control of your financial future, one budget at a time.
-
----
-
-## Related Articles
-
-- [Best Budgeting Tips for 2025](#)
-- [How to Track Expenses with Finrup](#)
-- [Multi-Currency Money Management Guide](#)
-- [Finrup vs. YNAB: Budget App Comparison](#)
-
-*Questions about budgeting features? Contact support at finrup@amritghimire.com*
+[Find Finrup on the App Store](https://apps.apple.com/app/id6752817572)

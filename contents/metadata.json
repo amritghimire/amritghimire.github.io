@@ -1,4 +1,34 @@
 {
+    "finrup-3-features": {
+        "title": "Finrup 3.0 features in practice: a weekend in Pokhara",
+        "category": "Tech",
+        "excerpt": "Find a bus fare, check monthly and yearly budgets together and see how a hotel payment changes your travel budget.",
+        "file": "tech/finrup-3-features.md",
+        "keywords": "finrup 3.0,budgets,transaction search,travel expenses",
+        "tags": "finrup,expense-tracking,budgeting",
+        "image_url": null,
+        "created_at": "2026-12-15T08:01:00+0545"
+    },
+    "finrup-siri-workflows": {
+        "title": "How to use Siri with Finrup 3.0 throughout the day",
+        "category": "Tech",
+        "excerpt": "Record an ATM withdrawal, log tea, check your cash balance, add client income and ask Siri what you spent.",
+        "file": "tech/finrup-siri-workflows.md",
+        "keywords": "finrup 3.0,Siri,Shortcuts,spending totals,transfer money",
+        "tags": "finrup,expense-tracking,siri,shortcuts",
+        "image_url": null,
+        "created_at": "2026-12-15T08:02:00+0545"
+    },
+    "finrup-3": {
+        "title": "What’s new in Finrup 3.0",
+        "category": "Tech",
+        "excerpt": "See monthly groceries and yearly travel in one budget list, plus improvements to Siri, search and syncing.",
+        "file": "tech/finrup-3.md",
+        "keywords": "finrup,finrup 3.0,expense tracking,monthly budget,yearly budget",
+        "tags": "finrup,budgeting,expense-tracking",
+        "image_url": null,
+        "created_at": "2026-12-15T08:00:00+0545"
+    },
     "biblioform-support": {
         "title": "Biblioform Support",
         "category": "Tech",
@@ -20,9 +50,9 @@
         "created_at": "2026-01-26T10:00:00-0500"
     },
     "finrup-expense-tracking-guide": {
-        "title": "How to Track Expenses with Finrup: Complete Guide",
+        "title": "How to track expenses in Finrup",
         "category": "Tech",
-        "excerpt": "Managing your personal finances doesn't have to be complicated. With Finrup, tracking expenses becomes effortless, whether you're on your iPhone, Mac, or Vision Pro. This comprehensive guide will walk you through everything you need to know about expense tracking with Finrup.",
+        "excerpt": "Choose between a receipt, a bank message, Siri and manual entry, then check which account and category changed.",
         "file": "tech/finrup-expense-tracking-guide.md",
         "keywords": "finrup,expense tracker,personal finance,budget app,track expenses,money management,ios,mac,visionos",
         "tags": "finrup,personal-finance,expense-tracking,budget-app",
@@ -30,9 +60,9 @@
         "created_at": "2025-01-15T10:00:00-0500"
     },
     "budgeting-tips-2025": {
-        "title": "20 Best Budgeting Tips for 2025",
+        "title": "20 practical budgeting tips for Finrup 3.0",
         "category": "Tech",
-        "excerpt": "Budgeting doesn't have to be restrictive or complicated. With the right strategies and tools like Finrup, you can create a sustainable budget that helps you achieve your financial goals while still enjoying life. Here are the best budgeting tips for 2025, backed by proven strategies and modern technology.",
+        "excerpt": "Set monthly limits for everyday expenses, plan for annual bills and check spending with Siri. Pick one of these 20 habits to try this week.",
         "file": "tech/budgeting-tips-2025.md",
         "keywords": "budgeting tips,personal budget,money management,financial planning,save money,50/30/20 rule,finrup,budget app",
         "tags": "finrup,budgeting,personal-finance,financial-planning",
@@ -72,7 +102,7 @@
     "siri-shortcuts-expense-tracking": {
         "title": "Using Siri Shortcuts for Expense Tracking with Finrup",
         "category": "Tech",
-        "excerpt": "Voice-activated expense tracking transforms how you manage money. Instead of pulling out your phone, opening an app, and filling in fields, you simply say 'Hey Siri, log my coffee purchase' and you're done. Finrup's deep Siri integration makes this seamless.",
+        "excerpt": "Enable Siri for your Finrup profile, check a balance and create a shortcut that asks for the price of your tea.",
         "file": "tech/siri-shortcuts-expense-tracking.md",
         "keywords": "siri shortcuts,voice expense tracking,automation,ios shortcuts,finrup,apple shortcuts,hands-free finance",
         "tags": "finrup,siri-shortcuts,automation,voice-commands",
@@ -82,7 +112,7 @@
     "finrup-advanced-automation": {
         "title": "Power user's guide to automation with Finrup",
         "category": "Tech",
-        "excerpt": "Finrup's advanced automation features allow you to create custom workflows and automate your financial life. This article will show you how to use Finrup's advanced automation features to automate your financial life.",
+        "excerpt": "Use a widget for cash purchases, recurring entries for bills and a tested Shortcuts automation for bank messages.",
         "file": "tech/finrup-advanced-automation.md",
         "keywords": "finrup,automation,workflows,custom workflows,financial life",
         "tags": "finrup,automation,workflows,custom-workflows",
@@ -90,9 +120,9 @@
         "created_at": "2025-12-07T12:00:00-0500"
     },
     "budgeting-feature-finrup": {
-        "title": "Budgeting features in Finrup",
+        "title": "Monthly and yearly budgets in Finrup 3.0",
         "category": "Tech",
-        "excerpt": "Finrup's budgeting features are designed to help you manage your finances more effectively. This article will show you how to use Finrup's budgeting features to manage your finances.",
+        "excerpt": "Set up groceries by month and travel by year, then check how much remains after a purchase.",
         "file": "tech/budgeting-feature-finrup.md",
         "keywords": "finrup,budgeting,features,management,finance",
         "tags": "finrup,budgeting,features,management,finance",

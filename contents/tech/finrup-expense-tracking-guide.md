@@ -1,6 +1,11 @@
+You’ve just paid Rs 850 for groceries. How do you record it before you forget? Here are four ways to capture the same purchase in [Finrup 3.0](/tech/finrup-3/). Pick one per payment.
 
+- **Bank message** — Use the payment message and check the purchase amount against the receipt. The available balance in the message is a different number.
+- **Receipt** — Use the receipt when you want to check the merchant or total. Make sure you record the final amount after discounts.
+- **Siri** — Use the Finrup expense shortcut when your hands are full. Check which account Siri matched, especially if two accounts have similar names.
+- **Manual entry** — For cash, enter 850, choose your cash account and select Groceries.
 
-Managing your personal finances doesn't have to be complicated. With Finrup, tracking expenses becomes effortless, whether you're on your iPhone, Mac, or Vision Pro. This comprehensive guide will walk you through everything you need to know about expense tracking with Finrup.
+Apple Intelligence features depend on device and language support. After saving, find the purchase in Transactions and check that it appears once as an expense. Then [check the remaining grocery budget](/tech/budgeting-feature-finrup/).
 
 ## Why Track Expenses?
 
@@ -50,11 +55,9 @@ The fastest way to track expenses is crucial for maintaining consistency. Finrup
 - Add notes (optional but recommended)
 - Save
 
-**Siri Integration (Voice Method)**
-"Hey Siri, add income in Finrup"
-"Hey Siri, get my account balance in Finrup"
+**Siri voice entry**
 
-The Siri integration makes expense tracking hands-free and quick.
+[Enable Siri for your profile](/tech/siri-shortcuts-expense-tracking/) and say “Hey Siri, add expense in Finrup.” Supply the missing details when prompted.
 
 **Keyboard Shortcuts (Mac)**
 - ⌘N: New transaction
@@ -92,7 +95,7 @@ Modern financial life involves multiple accounts. Finrup handles them effortless
 - **Account transfers**: Move money between accounts with proper tracking
 - **Multi-currency support**: Perfect for international banking or travel
 
-### 4. Multi-Currency Transfers (NEW Feature)
+### 4. Multi-Currency Transfers
 
 For those who deal with multiple currencies, Finrup now offers advanced currency conversion tracking:
 
@@ -321,7 +324,7 @@ Finrup syncs automatically via iCloud:
 A: Yes, Finrup is completely free with no ads, no in-app purchases, and all features included.
 
 **Q: Does Finrup connect to my bank?**
-A: No, Finrup doesn't connect to banks automatically. This ensures complete privacy and security. You manually enter transactions.
+A: No. Using a bank message to record an individual purchase doesn’t give Finrup access to your bank account.
 
 **Q: Can I use Finrup for business expenses?**
 A: Absolutely! Create a separate profile for business, and track all business-related transactions there.
@@ -358,10 +361,9 @@ Start tracking, start saving, start achieving your financial goals.
 
 ## Related Articles
 
-- [Best Budgeting Tips for 2025](#)
-- [Multi-Currency Money Management with Finrup](#)
-- [Using Siri Shortcuts for Expense Tracking](#)
-- [Finrup vs. YNAB: Which Budget App is Right for You?](#)
+- [Budgeting tips for Finrup 3.0](/tech/budgeting-tips-2025/)
+- [Multi-Currency Money Management with Finrup](/tech/multi-currency-money-management/)
+- [Using Siri Shortcuts for Expense Tracking](/tech/siri-shortcuts-expense-tracking/)
+- [Finrup vs. YNAB: Which Budget App is Right for You?](/tech/finrup-vs-ynab/)
 
 *Have questions about Finrup? Contact support at finrup@amritghimire.com*
-

@@ -1,5 +1,3 @@
-
-
 YNAB (You Need A Budget) and Finrup both take personal finance seriously, but they approach budgeting from different philosophical and technical perspectives. This detailed comparison will help you understand which app aligns better with your financial goals and lifestyle.
 
 ![Finrup vs YNAB Comparison](/img/posts/tech/finrup/finrup-vs-ynab.jpg)
@@ -142,7 +140,7 @@ Finrup takes a more flexible approach:
 #### Finrup: Manual Entry Focus
 
 **Entry Methods**:
-- **Siri**: "Hey Siri, add $30 restaurant expense"
+- **Siri**: "Hey Siri, add expense in Finrup"
 - **Quick Add**: In-app button, 10-second entry
 - **Keyboard Shortcuts**: ⌘N on Mac
 - **Menu Bar**: Mac always-accessible entry
@@ -198,7 +196,7 @@ Finrup takes a more flexible approach:
 #### Finrup: Deep Apple Integration
 
 **Native Features**:
-- **Siri Integration**: "Hey Siri, add income in Finrup" or "Hey Siri, get my account balance in Finrup"
+- **Siri Integration**: "Hey Siri, add income in Finrup" or "Hey Siri, check my Cash balance in Finrup"
 - **Shortcuts**: Custom automation workflows
 - **Widgets**: Quick-launch buttons to add expenses, income, or transfers
 - **iCloud Sync**: Automatic sync across all Apple devices
@@ -213,7 +211,7 @@ Finrup takes a more flexible approach:
 - Trackpad gestures
 - Multi-window support (Mac, visionOS)
 
-**Example Siri Shortcuts**:
+**Custom shortcuts you can create**
 - "Log coffee purchase" → adds predefined coffee expense
 - "Check bank balance" → reads current balance
 - "Add grocery expense" → prompts for amount, then logs
@@ -715,10 +713,9 @@ Download today:
 
 ## Related Articles
 
-- [Finrup vs. Mint: Which Budget App is Better?](#)
-- [How to Track Expenses with Finrup](#)
-- [Best Budgeting Tips for 2025](#)
-- [Multi-Currency Money Management Guide](#)
+- [Finrup vs. Mint: Which Budget App is Better?](/tech/finrup-vs-mint/)
+- [How to Track Expenses with Finrup](/tech/finrup-expense-tracking-guide/)
+- [Budgeting tips for Finrup 3.0](/tech/budgeting-tips-2025/)
+- [Multi-Currency Money Management Guide](/tech/multi-currency-money-management/)
 
 *Questions? Contact finrup@amritghimire.com*
-

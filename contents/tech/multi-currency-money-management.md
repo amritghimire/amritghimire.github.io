@@ -1,6 +1,4 @@
-
-
-In our increasingly globalized world, managing money across multiple currencies is no longer just for international businesses—it's a reality for digital nomads, expats, frequent travelers, online sellers, and remote workers. Finrup's new multi-currency features make managing international finances as simple as tracking domestic expenses.
+If a client pays you in dollars and you buy groceries in rupees, check which account each transaction belongs to. In [Finrup 3.0](/tech/finrup-siri-workflows/), a Siri spending query gives you separate totals for each currency.
 
 ![Finrup Multi-Currency Management](/img/posts/tech/finrup/finrup-multi-currency.jpg)
 
@@ -522,10 +520,9 @@ Take control of your international finances with confidence.
 
 ## Related Articles
 
-- [How to Track Expenses with Finrup](#)
-- [Best Budgeting Tips for 2025](#)
-- [Setting Up Your First Budget in Finrup](#)
-- [Finrup vs. Other Finance Apps](#)
+- [How to Track Expenses with Finrup](/tech/finrup-expense-tracking-guide/)
+- [Budgeting tips for Finrup 3.0](/tech/budgeting-tips-2025/)
+- [Setting Up Your First Budget in Finrup](/tech/budgeting-feature-finrup/)
+- [Finrup vs. Other Finance Apps](/tech/finrup-vs-ynab/)
 
 *Questions about multi-currency management or Finrup? Contact support at finrup@amritghimire.com*
-

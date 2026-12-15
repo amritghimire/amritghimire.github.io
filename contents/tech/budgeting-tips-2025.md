@@ -1,6 +1,4 @@
-
-
-Budgeting doesn't have to be restrictive or complicated. With the right strategies and tools like Finrup, you can create a sustainable budget that helps you achieve your financial goals while still enjoying life. Here are the best budgeting tips for 2025, backed by proven strategies and modern technology.
+A grocery run and an annual insurance payment can land on the same day. How do you tell whether either one puts you over budget? In [Finrup 3.0](/tech/budgeting-feature-finrup/), you can check the month’s groceries and the year’s insurance in one list. Start with the tip that fits the next payment you expect.
 
 ## 1. Start with the 50/30/20 Rule
 
@@ -28,7 +26,7 @@ Not everyone's situation fits perfectly. Adjust based on your circumstances:
 Studies show that people who track their spending save 20% more than those who don't. But the key is making tracking effortless.
 
 **How Finrup Helps**:
-- **Siri Integration**: "Hey Siri, add income in Finrup" or "Hey Siri, get my account balance in Finrup"
+- **Siri** — [Enable voice commands](/tech/siri-shortcuts-expense-tracking/) and say “Add expense in Finrup.” Check the account and category before repeating an entry.
 - **Quick entry**: Log transactions in under 10 seconds
 - **Quick-launch widgets**: Open add expense, income, or transfer screens instantly
 - **Multiple platforms**: Track on iPhone, iPad, Mac, or Vision Pro—wherever you are
@@ -127,7 +125,7 @@ Set aside time each month to review:
 3. **Week 3**: Make small adjustments
 4. **Week 4**: Review full month and plan next month
 
-**How Finrup Helps**: Generate monthly reports with one tap. See spending trends over time. Compare month-to-month to identify patterns. Export reports for deeper analysis.
+**How Finrup helps** — Open the category’s spending history and compare the last two complete months. Check the current month separately so a partial month doesn’t look like a sudden drop.
 
 ## 9. Set SMART Financial Goals
 
@@ -142,7 +140,7 @@ Set aside time each month to review:
 
 **Example SMART Goals**:
 - Pay off $5,000 credit card debt in 12 months
-- Save $15,000 for a down payment by December 2025
+- Save $15,000 for a down payment over the next 24 months
 - Build a $10,000 emergency fund in 18 months
 - Reduce dining out expenses by 30% over 6 months
 
@@ -174,7 +172,7 @@ The envelope method allocates cash to physical envelopes for each category. The 
 3. Stop spending when an envelope is empty
 4. Move money between envelopes consciously
 
-**How Finrup Helps**: Categories act as digital envelopes. Set spending limits for each category. Visual indicators show when you're approaching limits. Real-time balance tracking per category.
+**How Finrup helps** — In Budgets, choose **Every month** for Groceries. After your next shop, check the amount used against the limit. If you have enough history, try **Suggest limits from history** and adjust the amount before saving.
 
 ## 12. Plan for Irregular Expenses
 
@@ -197,7 +195,7 @@ Many people forget about irregular expenses that occur annually or semi-annually
 3. Divide by 12
 4. Save that amount monthly
 
-**How Finrup Helps**: Set up recurring transactions with custom frequencies. Track annual expenses throughout the year. Create a "Sinking Funds" category for irregular expenses.
+**How Finrup helps** — Set Insurance to **Every year**. If the premium is $1,200, you might earmark $100 each month. Record the premium once when you pay it. Moving money between your own accounts is a transfer.
 
 ## 13. Practice Conscious Spending
 
@@ -279,7 +277,7 @@ Some categories consistently blow your budget. For these, physical cash adds fri
 3. Use only that cash for the category
 4. When it's gone, stop spending
 
-**How Finrup Helps**: Still track cash spending in the app. Set a cash account with a weekly allocation. Monitor your success over time.
+**How Finrup helps** — [Tell Siri “Transfer money in Finrup”](/tech/finrup-siri-workflows/) to record a withdrawal from Bank to Cash. Record purchases as expenses from Cash.
 
 ## 18. Factor in Lifestyle Inflation
 
@@ -369,7 +367,7 @@ Ready to implement these budgeting tips? Here's your first week:
 
 ## Conclusion
 
-Effective budgeting in 2025 combines timeless principles with modern tools. The 50/30/20 rule provides structure, tracking creates awareness, and automation ensures consistency. Tools like Finrup make the mechanics effortless so you can focus on achieving your financial goals.
+At the end of the week, choose one category to review. Check the purchases behind the total, decide whether the limit still fits and make one change for next week.
 
 Remember: A budget isn't about restriction—it's about intention. It's not about saying "no" to everything; it's about saying "yes" to what matters most.
 
@@ -384,10 +382,9 @@ Take control of your financial future, one budget at a time.
 
 ## Related Articles
 
-- [How to Track Expenses with Finrup](#)
-- [Multi-Currency Money Management Guide](#)
-- [Setting Up Your First Budget in Finrup](#)
-- [Finrup vs. YNAB: Budget App Comparison](#)
+- [How to Track Expenses with Finrup](/tech/finrup-expense-tracking-guide/)
+- [Multi-Currency Money Management Guide](/tech/multi-currency-money-management/)
+- [Setting Up Your First Budget in Finrup](/tech/budgeting-feature-finrup/)
+- [Finrup vs. YNAB: Budget App Comparison](/tech/finrup-vs-ynab/)
 
 *Questions about budgeting or Finrup? Contact support at finrup@amritghimire.com*
-

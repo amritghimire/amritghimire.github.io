@@ -1,5 +1,3 @@
-
-
 Choosing the right budgeting app can transform your financial life. Mint has been a household name in personal finance for years, while Finrup offers a fresh, privacy-focused alternative optimized for Apple devices. This comprehensive comparison will help you decide which app best suits your needs.
 
 ![Finrup vs Mint Comparison](/img/posts/tech/finrup/finrup-vs-mint.jpg)
@@ -119,7 +117,7 @@ Choosing the right budgeting app can transform your financial life. Mint has bee
 #### Finrup: Native Apple Experience
 
 **Integration Features**:
-- **Siri**: "Hey Siri, add income in Finrup" or "Hey Siri, get my account balance in Finrup"
+- **Siri**: "Hey Siri, add income in Finrup" or "Hey Siri, check my Cash balance in Finrup"
 - **Shortcuts**: Create custom workflows for common transactions
 - **Apple Intelligence**: Initial category suggestions and recurring transaction detection
 - **Widgets**: Quick-launch buttons for adding expenses, income, or transfers
@@ -581,10 +579,9 @@ Download today:
 
 ## Related Articles
 
-- [Finrup vs. YNAB: Which Budget App is Right for You?](#)
-- [How to Track Expenses with Finrup](#)
-- [Best Budgeting Tips for 2025](#)
-- [Multi-Currency Money Management Guide](#)
+- [Finrup vs. YNAB: Which Budget App is Right for You?](/tech/finrup-vs-ynab/)
+- [How to Track Expenses with Finrup](/tech/finrup-expense-tracking-guide/)
+- [Budgeting tips for Finrup 3.0](/tech/budgeting-tips-2025/)
+- [Multi-Currency Money Management Guide](/tech/multi-currency-money-management/)
 
 *Have questions? Contact finrup@amritghimire.com*
-

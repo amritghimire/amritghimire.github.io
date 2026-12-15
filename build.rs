@@ -27,7 +27,7 @@ type PostMetadata = HashMap<String, MetadataJson>;
 
 fn main() -> Result<(), Box<dyn Error>> {
     let metadata: PostMetadata = serde_json::from_str(METADATA)?;
-    let mut url_links = vec![format!("/posts/")];
+    let mut url_links = vec!["/posts/".to_string()];
     let mut urls = vec![
         UrlEntryBuilder::default()
             .loc(WEBSITE.parse().unwrap())

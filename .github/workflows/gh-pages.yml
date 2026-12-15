@@ -87,9 +87,12 @@ jobs:
       - uses: Swatinem/rust-cache@v1
       - run: rustup target add wasm32-unknown-unknown
       - name: Install Trunk
-        uses: baptiste0928/cargo-install@v1
-        with:
-          crate: trunk
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-gnu.tar.gz -o trunk.tar.gz
+          echo "26fca8a9952e46cd7d8b8b9a2e2c1786c090fc14b8e10b6678ab4d0f9f1a385f  trunk.tar.gz" | sha256sum --check
+          tar -xzf trunk.tar.gz -C "$HOME/.cargo/bin" trunk
+          trunk --version
       - name: Run cargo build first
         run: cargo build --release
       - name: Build

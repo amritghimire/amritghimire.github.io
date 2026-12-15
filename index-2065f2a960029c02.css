@@ -25,9 +25,9 @@
   --spacing-xl: 2rem;
   --spacing-2xl: 3rem;
   --spacing-3xl: 4rem;
-  --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-family-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-family-mono: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+  --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-heading: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
   --transition-fast: 0.15s ease;
   --transition-base: 0.3s ease;
   --transition-slow: 0.5s ease;
@@ -604,13 +604,13 @@ section:nth-child(10) {
   transform: scale(1.05);
 }
 
+.content.has-text-weight-semibold {
+  font-weight: 400 !important;
+}
 .content {
   text-align: left !important;
   opacity: 1 !important;
   visibility: visible !important;
-}
-.content.has-text-weight-semibold {
-  font-weight: 400 !important;
 }
 .content h1, .content h2, .content h3, .content h4, .content h5, .content h6 {
   margin-top: 2rem;

@@ -1,0 +1,516 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-hkbrpulz><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Multi-Currency Money Management Guide with Finrup | Amrit Ghimire</title><meta name="description" content="In our increasingly globalized world, managing money across multiple currencies is no longer just for international businesses—it's a reality for digital nomads, expats, frequent travelers, online sel"><meta name="theme-color" content="#d6e4ec"><link rel="canonical" href="https://amritghimire.com/tech/multi-currency-money-management/"><meta property="og:title" content="Multi-Currency Money Management Guide with Finrup | Amrit Ghimire"><meta property="og:description" content="In our increasingly globalized world, managing money across multiple currencies is no longer just for international businesses—it's a reality for digital nomads, expats, frequent travelers, online sel"><meta property="og:type" content="article"><meta property="og:url" content="https://amritghimire.com/tech/multi-currency-money-management/"><meta property="og:image" content="https://amritghimire.com/img/amrit.webp"><meta property="og:site_name" content="Amrit Ghimire"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico"><link rel="preload" href="/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: All posts" href="/feed.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Tech" href="/feed-tech.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Literature" href="/feed-literature.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amrit Ghimire","alternateName":"Amrit Ghimire, Ranjit","url":"https://amritghimire.com","image":"https://amritghimire.com/img/amrit.webp","jobTitle":"Software Engineer","sameAs":["https://github.com/amritghimire","https://www.linkedin.com/in/iamritghimire/","https://keybase.io/amritghimire"]}</script><style>.title[data-astro-cid-5t6mlxd4]{font-size:var(--size-entry)}li[data-astro-cid-5t6mlxd4]+li[data-astro-cid-5t6mlxd4]{margin-top:.875rem}p[data-astro-cid-5t6mlxd4]{font-size:var(--size-small)}
+.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0, 5fr) minmax(0, 7fr) var(--portrait);align-items:baseline;gap:.5rem clamp(1.5rem,3vw,3rem);padding-block:1.125rem 1.375rem;display:grid;position:relative}.detail[data-astro-cid-icvr3q5l]:has(:is(.cover,.screens)){align-self:start}.row[data-astro-cid-icvr3q5l]:before{border-top:1px solid var(--rule);content:"";position:absolute;inset:0 0 auto}.strong[data-astro-cid-icvr3q5l]:before{border-color:var(--ink)}h1[data-astro-cid-icvr3q5l],h2[data-astro-cid-icvr3q5l]{font-size:var(--size-title);letter-spacing:-.01em;overflow-wrap:break-word;text-wrap:balance;line-height:1.15}[data-astro-cid-icvr3q5l]:lang(ne){letter-spacing:0;line-height:1.4}.side[data-astro-cid-icvr3q5l]{font-size:var(--size-small);grid-area:1/3;font-style:italic}@media (width<=52rem){.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0,1fr)}.side[data-astro-cid-icvr3q5l]{grid-area:auto;margin-bottom:.5rem}}@media (prefers-reduced-motion:no-preference){.row[data-astro-cid-icvr3q5l]:before{transform-origin:0;animation:.9s cubic-bezier(.16,1,.3,1) backwards rule}.row[data-astro-cid-icvr3q5l]:nth-of-type(2):before{animation-delay:90ms}.row[data-astro-cid-icvr3q5l]:nth-of-type(3):before{animation-delay:.18s}.row[data-astro-cid-icvr3q5l]:nth-of-type(4):before{animation-delay:.27s}.row[data-astro-cid-icvr3q5l]:nth-of-type(n+5):before{animation-delay:.36s}@keyframes rule{0%{transform:scaleX(0)}}}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.BN7hftjh.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.Dpl8O0n8.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.JSo3m7qk.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.BgfF-LP5.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-normal.Ca2un1sK.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.DJZH_-Os.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.D-pV9WPi.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.DQHYMJ_v.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.CF5WPSRu.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-italic.22z0lqHR.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-italic.XcTTAwq1.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--sheet:#d6e4ec;--ink:#16294a;--ink-soft:#3b5578;--rule:#8fa9bf;--margin:clamp(1rem, 4.5vw, 4rem);--portrait:clamp(6.25rem, 10vw, 8.5rem);--size-small:1.0625rem;--size-body:1.25rem;--size-entry:clamp(1.375rem, 1.2rem + .5vw, 1.625rem);--size-letter:clamp(1.4375rem, 1.15rem + 1.1vw, 1.875rem);--size-title:clamp(1.875rem, 1.45rem + 1.7vw, 2.75rem);accent-color:var(--ink);caret-color:var(--ink);scrollbar-color:var(--rule) var(--sheet)}*,:before,:after{box-sizing:border-box}body{max-width:96rem;padding:0 var(--margin);color:var(--ink);font:400 var(--size-body) / 1.45 "Tiro Devanagari Hindi", serif;font-synthesis:none;margin:0 auto}html{background:var(--sheet);-webkit-text-size-adjust:100%}h1,h2,p,ul{font-size:inherit;margin:0;padding:0;font-weight:400}p{text-wrap:pretty}ul{list-style:none}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}::selection{background:var(--ink);color:var(--sheet)}:focus-visible{outline:2px solid var(--ink);outline-offset:4px}.soft{color:var(--ink-soft)}input{border:1px solid var(--ink);width:100%;color:inherit;font:inherit;background:0 0;border-radius:0;padding:.5rem .75rem}button{border:1px solid var(--ink);color:inherit;font:inherit;cursor:pointer;background:0 0;border-radius:0;padding:.5rem .75rem}button:hover,button:active{background:var(--ink);color:var(--sheet)}.links{flex-wrap:wrap;gap:.25rem 1.5rem;display:flex}p+.links{margin-top:.5rem}p+.lead{font-size:var(--size-entry);margin-top:1rem}.lines li+li,.lines+p{margin-top:.5rem}.prose{overflow-wrap:break-word;line-height:1.6}.prose>:first-child{margin-top:0}.prose :is(p,ul,ol,pre,table,blockquote){margin:0 0 1.25rem}.prose :is(h2,h3,h4){text-wrap:balance;margin:2.75rem 0 .75rem;font-size:clamp(1.625rem,1.5rem + .5vw,1.875rem);font-weight:400;line-height:1.3}.prose :is(h3,h4){font-size:var(--size-entry);margin-top:2rem}.prose h4{font-style:italic}.prose strong{font-style:italic;font-weight:400}.prose :is(ul,ol){padding-left:1.25em}.prose ul{list-style:outside}.prose li{margin-bottom:.375rem}.prose li::marker{color:var(--ink-soft)}.prose :is(li>p,li>ul,li>ol){margin-bottom:.375rem}.prose img{width:auto;max-width:100%;height:auto;max-height:34rem;margin-block:2rem;display:block}.prose table{border-collapse:collapse;font-size:var(--size-small);display:block;overflow-x:auto}.prose :is(th,td){border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;padding:.5rem 1.5rem .5rem 0;font-weight:400}.prose :is(th,td):last-child{padding-right:0}@media (width<=30rem){.prose :is(th,td):not(:last-child){padding-right:.75rem}}.prose th{border-color:var(--ink);font-style:italic}.prose :is(code,pre){font-family:ui-monospace,SF Mono,Menlo,Consolas,monospace;font-size:.85em}.prose pre{border:1px solid var(--rule);padding:1rem;overflow-x:auto}.prose pre code{font-size:inherit}.prose hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}.prose blockquote{color:var(--ink-soft);padding-left:1.5rem}.poem{text-wrap:wrap;font-size:clamp(1.1875rem,1rem + .9vw,1.625rem);line-height:1.9}.poem p{text-wrap:wrap;margin-bottom:1.5em}.poem:lang(ne) strong{font-style:normal}.line{text-indent:-2em;padding-left:2em;display:block}.byline{color:var(--ink-soft);font-size:var(--size-small)}.byline :is(strong,em){font-style:normal}.skip[data-astro-cid-hkbrpulz]{position:absolute;top:.5rem;transform:translateY(-200%)}.skip[data-astro-cid-hkbrpulz]:focus{transform:none}header[data-astro-cid-hkbrpulz]{font-size:var(--size-small);flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;padding-block:1.5rem;display:flex}nav[data-astro-cid-hkbrpulz]{gap:clamp(1rem,2.5vw,2rem);display:flex}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{outline-offset:0;padding-block:.625rem;text-decoration:none}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]:hover,nav[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz][aria-current]{text-decoration:underline 1px}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{vertical-align:-.2em;display:none}.search[data-astro-cid-hkbrpulz][aria-current] svg[data-astro-cid-hkbrpulz]{border-bottom:1px solid}footer[data-astro-cid-hkbrpulz]{border-top:1px solid var(--ink);font-size:var(--size-small);grid-template-columns:1.6fr repeat(4,auto);gap:2.5rem clamp(1.5rem,3.5vw,4rem);margin-top:clamp(4rem,9vw,7rem);padding-block:2rem 3.5rem;display:grid}form[data-astro-cid-hkbrpulz]{gap:.75rem;max-width:26rem;display:grid}h2[data-astro-cid-hkbrpulz]{font-size:var(--size-entry)}label[data-astro-cid-hkbrpulz]{margin-bottom:-.5rem}.choices[data-astro-cid-hkbrpulz]{flex-wrap:wrap;gap:.5rem;display:flex}footer[data-astro-cid-hkbrpulz] li[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.25rem;display:inline-block}@media (width<=30rem){header[data-astro-cid-hkbrpulz]{gap:0 .375rem;font-size:.9375rem}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.75rem}nav[data-astro-cid-hkbrpulz]{gap:clamp(.4rem,8vw - 1.4rem,1rem)}.search[data-astro-cid-hkbrpulz]{margin:0 -.8125rem 0 -.4rem;padding-inline:.8125rem}.search[data-astro-cid-hkbrpulz] span[data-astro-cid-hkbrpulz]{display:none}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{display:inline}}@media (width<=23rem){header[data-astro-cid-hkbrpulz]{font-size:.875rem}}@media (width<=60rem){footer[data-astro-cid-hkbrpulz]{grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr))}form[data-astro-cid-hkbrpulz]{grid-column:1/-1}}
+time[data-astro-cid-km42ov5h],time[data-astro-cid-km42ov5h]+a[data-astro-cid-km42ov5h],.feed[data-astro-cid-km42ov5h]{display:block}.cover[data-astro-cid-km42ov5h]{width:auto;max-width:100%;height:auto;max-height:32rem;margin-block:.5rem 2rem;display:block}.after[data-astro-cid-km42ov5h]{gap:.75rem;margin-top:3rem;display:grid}.after[data-astro-cid-km42ov5h] ul[data-astro-cid-km42ov5h]{font-size:var(--size-small);flex-wrap:wrap;gap:.25rem 1.25rem;display:flex}
+</style></head><body data-astro-cid-hkbrpulz><a class="skip" href="#main" data-astro-cid-hkbrpulz>Skip to content</a><header data-astro-cid-hkbrpulz><a href="/" data-astro-cid-hkbrpulz>Amrit Ghimire, Ranjit</a><nav aria-label="Main" data-astro-cid-hkbrpulz><a href="/apps/" data-astro-cid-hkbrpulz>Apps</a><a href="/posts/" aria-current="true" data-astro-cid-hkbrpulz>Writing</a><a href="/about/" data-astro-cid-hkbrpulz>About</a><a class="search" href="/search/" aria-label="Search" data-astro-cid-hkbrpulz><span data-astro-cid-hkbrpulz>Search</span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" data-astro-cid-hkbrpulz><circle cx="7.5" cy="7.5" r="5.5" data-astro-cid-hkbrpulz></circle><path d="m11.6 11.6 5 5" data-astro-cid-hkbrpulz></path></svg></a></nav></header><main id="main" data-astro-cid-hkbrpulz><article data-pagefind-body data-pagefind-meta="lang:en" data-astro-cid-km42ov5h><section class="row" data-astro-cid-icvr3q5l><h1 lang="en" data-astro-cid-icvr3q5l="true">Multi-Currency Money Management Guide with Finrup</h1><div class="side" data-astro-cid-icvr3q5l><time datetime="2025-01-15" data-pagefind-ignore data-astro-cid-km42ov5h>15 January 2025</time><a href="/category/tech/" data-pagefind-ignore data-astro-cid-km42ov5h>Tech</a></div><div class="detail" data-astro-cid-icvr3q5l><div class="prose" lang="en" data-astro-cid-km42ov5h><p>If a client pays you in dollars and you buy groceries in rupees, check which account each transaction belongs to. In <a href="/tech/finrup-siri-workflows/">Finrup 3.0</a>, a Siri spending query gives you separate totals for each currency.</p>
+<p><img loading="lazy" width="313" height="680" src="/img/posts/tech/finrup/finrup-multi-currency.jpg" alt="Finrup Multi-Currency Management"></p>
+<h2 id="who-needs-multi-currency-money-management">Who Needs Multi-Currency Money Management?</h2>
+<h3 id="digital-nomads-and-remote-workers">Digital Nomads and Remote Workers</h3>
+<p>Working from different countries means dealing with:</p>
+<ul>
+<li>Salary in one currency</li>
+<li>Living expenses in another</li>
+<li>Savings in a third currency</li>
+<li>Multiple bank accounts across countries</li>
+</ul>
+<h3 id="frequent-travelers">Frequent Travelers</h3>
+<p>Travel enthusiasts face unique challenges:</p>
+<ul>
+<li>Converting money at airports or exchanges</li>
+<li>Credit card foreign transaction fees</li>
+<li>Tracking expenses in multiple currencies</li>
+<li>Budget planning across different countries</li>
+</ul>
+<h3 id="expats-and-international-students">Expats and International Students</h3>
+<p>Living abroad long-term requires:</p>
+<ul>
+<li>Managing home country finances</li>
+<li>Building savings in the new country</li>
+<li>Sending money home (remittances)</li>
+<li>Preparing for eventual return or next move</li>
+</ul>
+<h3 id="online-business-owners-and-freelancers">Online Business Owners and Freelancers</h3>
+<p>Earning globally means handling:</p>
+<ul>
+<li>Client payments in various currencies</li>
+<li>International contractor payments</li>
+<li>Multiple merchant accounts</li>
+<li>Currency conversion fees and timing</li>
+</ul>
+<h3 id="cryptocurrency-investors">Cryptocurrency Investors</h3>
+<p>Digital assets add complexity:</p>
+<ul>
+<li>Tracking crypto holdings</li>
+<li>Converting between crypto and fiat</li>
+<li>Capital gains across currencies</li>
+<li>Portfolio diversification</li>
+</ul>
+<h3 id="international-families">International Families</h3>
+<p>Multi-national families need to:</p>
+<ul>
+<li>Support family members in different countries</li>
+<li>Plan for visits and relocations</li>
+<li>Manage inheritance across borders</li>
+<li>Track expenses for tax purposes in multiple jurisdictions</li>
+</ul>
+<h2 id="understanding-currency-exchange-basics">Understanding Currency Exchange Basics</h2>
+<h3 id="the-real-exchange-rate-vs-what-you-pay">The Real Exchange Rate vs. What You Pay</h3>
+<p><strong>Mid-Market Rate</strong>: The “true” exchange rate you see on Google
+<strong>Bank Rate</strong>: Typically 2-5% markup from mid-market
+<strong>Credit Card Rate</strong>: Usually better than banks, 1-3% markup
+<strong>Currency Exchange Kiosks</strong>: Often 5-10% markup (avoid when possible)</p>
+<h3 id="how-conversion-fees-impact-your-budget">How Conversion Fees Impact Your Budget</h3>
+<p>Example: Converting $10,000 USD to EUR</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Rate Markup</th>
+<th>Fee</th>
+<th>Total Cost</th>
+<th>You Receive (at 1 EUR = 0.92 USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mid-Market</td>
+<td>0%</td>
+<td>$0</td>
+<td>$0</td>
+<td>€10,870</td>
+</tr>
+<tr>
+<td>Good Bank</td>
+<td>2%</td>
+<td>$15</td>
+<td>$215</td>
+<td>€10,653</td>
+</tr>
+<tr>
+<td>Average Bank</td>
+<td>3.5%</td>
+<td>$25</td>
+<td>$375</td>
+<td>€10,495</td>
+</tr>
+<tr>
+<td>Airport Exchange</td>
+<td>8%</td>
+<td>$30</td>
+<td>$830</td>
+<td>€10,040</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Impact</strong>: Poor exchange choices can cost you $800+ on a $10,000 transfer.</p>
+<h3 id="exchange-rate-volatility">Exchange Rate Volatility</h3>
+<p>Currency values fluctuate constantly due to:</p>
+<ul>
+<li>Economic indicators</li>
+<li>Political events</li>
+<li>Central bank policies</li>
+<li>Market sentiment</li>
+<li>Global crises</li>
+</ul>
+<p><strong>Smart Strategy</strong>: Track rates over time and convert during favorable periods when possible.</p>
+<h2 id="finrups-multi-currency-features">Finrup’s Multi-Currency Features</h2>
+<h3 id="1-multiple-currency-accounts">1. Multiple Currency Accounts</h3>
+<p>Set up unlimited accounts in any currency:</p>
+<ul>
+<li>USD checking account</li>
+<li>EUR savings account</li>
+<li>GBP business account</li>
+<li>JPY travel fund</li>
+<li>INR investment account</li>
+</ul>
+<p><strong>Each account maintains</strong>:</p>
+<ul>
+<li>Native currency balance</li>
+<li>Transaction history</li>
+<li>Account type (checking, savings, credit, etc.)</li>
+<li>Custom notes and descriptions</li>
+</ul>
+<h3 id="2-multi-currency-transfers-new">2. Multi-Currency Transfers (NEW)</h3>
+<p>Transfer money between accounts with different currencies:</p>
+<p><strong>Automatic Features</strong>:</p>
+<ul>
+<li>Conversion rate input with 4 decimal precision</li>
+<li>Destination amount calculation</li>
+<li>Bi-directional updates (change rate or amount, other updates automatically)</li>
+<li>Rate caching for future transfers</li>
+<li>Historical rate tracking</li>
+</ul>
+<p><strong>Example Transfer</strong>:</p>
+<pre><code>From: USD Checking Account
+Amount: $1,000
+To: EUR Savings Account
+Conversion Rate: 0.9200
+Destination Amount: €920
+</code></pre>
+<p>The system remembers your conversion rate for future USD→EUR transfers, but you can always override it.</p>
+<h3 id="3-conversion-rate-management">3. Conversion Rate Management</h3>
+<p><strong>Smart Rate Caching</strong>:</p>
+<ul>
+<li>Finrup stores conversion rates you use</li>
+<li>Auto-populates cached rates for repeat currency pairs</li>
+<li>You maintain full control to update rates anytime</li>
+<li>Historical view of rates used over time</li>
+</ul>
+<p><strong>Best Practices</strong>:</p>
+<ul>
+<li>Update rates from reliable sources (XE.com, Google Finance)</li>
+<li>Consider using the actual rate you received from your bank</li>
+<li>Document the source in transaction notes for future reference</li>
+</ul>
+<h3 id="4-comprehensive-multi-currency-reporting">4. Comprehensive Multi-Currency Reporting</h3>
+<p><strong>Dashboard Views</strong>:</p>
+<ul>
+<li>See all accounts in their native currencies</li>
+<li>Optional: View total portfolio in a primary currency</li>
+<li>Individual account balances remain in original currency</li>
+<li>Visual breakdown by currency</li>
+</ul>
+<p><strong>Transaction History</strong>:</p>
+<ul>
+<li>Each transaction shows original currency</li>
+<li>Transfers display both source and destination amounts</li>
+<li>Conversion rates visible for all cross-currency transactions</li>
+<li>Filter and search across all currencies</li>
+</ul>
+<p><strong>Analytics</strong>:</p>
+<ul>
+<li>Spending by currency</li>
+<li>Conversion costs over time</li>
+<li>Best and worst exchange rates received</li>
+<li>Currency exposure breakdown</li>
+</ul>
+<h2 id="practical-multi-currency-management-strategies">Practical Multi-Currency Management Strategies</h2>
+<h3 id="strategy-1-the-three-account-system">Strategy 1: The Three-Account System</h3>
+<p>Perfect for expats and remote workers:</p>
+<p><strong>Home Country Account</strong> (e.g., USD)</p>
+<ul>
+<li>Emergency fund</li>
+<li>Long-term savings</li>
+<li>Investments tied to home country</li>
+<li>Tax payments</li>
+</ul>
+<p><strong>Current Country Account</strong> (e.g., EUR)</p>
+<ul>
+<li>Daily living expenses</li>
+<li>Rent and utilities</li>
+<li>Local savings</li>
+<li>Entertainment and dining</li>
+</ul>
+<p><strong>Buffer Account</strong> (Either currency)</p>
+<ul>
+<li>Holds 1-2 months expenses</li>
+<li>For exchange rate timing</li>
+<li>Smooth cash flow gaps</li>
+<li>Travel and transitions</li>
+</ul>
+<h3 id="strategy-2-the-currency-hedging-approach">Strategy 2: The Currency Hedging Approach</h3>
+<p>For those dealing with significant currency exposure:</p>
+<p><strong>Principle</strong>: Don’t keep all funds in one currency</p>
+<p><strong>Implementation</strong>:</p>
+<ul>
+<li>40% in primary currency (where you live)</li>
+<li>30% in secondary currency (where you earn or came from)</li>
+<li>20% in stable currencies (USD, EUR, CHF)</li>
+<li>10% in growth/emerging currencies (if experienced)</li>
+</ul>
+<p><strong>Benefits</strong>:</p>
+<ul>
+<li>Reduces exchange rate risk</li>
+<li>Capitalizes on currency movements</li>
+<li>Provides flexibility for future moves</li>
+</ul>
+<h3 id="strategy-3-the-smart-conversion-timing">Strategy 3: The Smart Conversion Timing</h3>
+<p>Minimize conversion costs by being strategic:</p>
+<p><strong>When to Convert</strong>:</p>
+<ul>
+<li>During favorable exchange rates (set alerts)</li>
+<li>Large lump sums (better rates for larger amounts)</li>
+<li>When you have timeline flexibility</li>
+<li>Using low-fee services (Wise, Revolut for personal; banks for business)</li>
+</ul>
+<p><strong>When to Wait</strong>:</p>
+<ul>
+<li>During high volatility periods</li>
+<li>When rates are historically unfavorable</li>
+<li>If you don’t need the funds immediately</li>
+<li>Before major economic announcements</li>
+</ul>
+<h3 id="strategy-4-the-expense-optimization-method">Strategy 4: The Expense Optimization Method</h3>
+<p>Choose the right currency for each expense:</p>
+<p><strong>Pay in Local Currency When</strong>:</p>
+<ul>
+<li>At restaurants and shops</li>
+<li>For recurring bills</li>
+<li>When exchange rate is favorable</li>
+<li>Using local bank/payment method</li>
+</ul>
+<p><strong>Pay in Home Currency When</strong>:</p>
+<ul>
+<li>Large one-time purchases (better fraud protection)</li>
+<li>Online shopping from home country</li>
+<li>Services billed in home currency anyway</li>
+</ul>
+<p><strong>Track in Finrup</strong>:</p>
+<ul>
+<li>Note which currency was actually charged</li>
+<li>Record any foreign transaction fees</li>
+<li>Calculate the effective exchange rate received</li>
+<li>Learn which payment methods offer best rates</li>
+</ul>
+<h2 id="advanced-multi-currency-scenarios">Advanced Multi-Currency Scenarios</h2>
+<h3 id="scenario-1-digital-nomad-managing-4-currencies">Scenario 1: Digital Nomad Managing 4 Currencies</h3>
+<p><strong>Profile</strong>: Sarah works remotely for a US company while traveling</p>
+<p><strong>Setup in Finrup</strong>:</p>
+<ul>
+<li>USD Account: Business checking (receives salary)</li>
+<li>EUR Account: European spending (currently in Spain)</li>
+<li>THB Account: Thailand travel fund (planned trip)</li>
+<li>GBP Account: UK savings (previous residence)</li>
+</ul>
+<p><strong>Monthly Workflow</strong>:</p>
+<ol>
+<li>Salary arrives in USD account ($6,000)</li>
+<li>Transfer living expenses to EUR ($2,500 → €2,300)</li>
+<li>Transfer travel savings to THB ($500 → ฿17,000)</li>
+<li>Keep rest in USD for flexibility</li>
+<li>Track all expenses in their respective currencies</li>
+<li>Monthly review: Which currency provided best value?</li>
+</ol>
+<p><strong>Finrup Helps</strong>: Each transfer automatically calculates and saves conversion rates. Spending reports show expenses by currency and category.</p>
+<h3 id="scenario-2-freelancer-with-international-clients">Scenario 2: Freelancer with International Clients</h3>
+<p><strong>Profile</strong>: Mark designs websites for clients worldwide</p>
+<p><strong>Setup in Finrup</strong>:</p>
+<ul>
+<li>USD Account: Primary business (US clients - 60% of income)</li>
+<li>EUR Account: European clients (30% of income)</li>
+<li>CAD Account: Canadian personal finances (where he lives)</li>
+</ul>
+<p><strong>Business Workflow</strong>:</p>
+<ol>
+<li>Invoice clients in their currency (USD or EUR)</li>
+<li>Receive payments to respective accounts</li>
+<li>Monthly: Convert business earnings to CAD</li>
+<li>Track by client currency for revenue analysis</li>
+<li>Separate business and personal expenses clearly</li>
+<li>Export multi-currency reports for taxes</li>
+</ol>
+<p><strong>Tax Consideration</strong>: Track conversion rates used for income (affects tax reporting). Finrup’s detailed transaction notes accommodate this.</p>
+<h3 id="scenario-3-international-student-managing-finances">Scenario 3: International Student Managing Finances</h3>
+<p><strong>Profile</strong>: Li studies in the US, family support from China</p>
+<p><strong>Setup in Finrup</strong>:</p>
+<ul>
+<li>USD Account: Student checking (daily expenses)</li>
+<li>CNY Account: Chinese savings (family transfers)</li>
+<li>USD Savings: Emergency fund</li>
+</ul>
+<p><strong>Monthly Workflow</strong>:</p>
+<ol>
+<li>Receive CNY from family (¥20,000)</li>
+<li>Convert portion to USD for expenses (¥8,000 → $1,150)</li>
+<li>Keep rest in CNY (better interest rates)</li>
+<li>Track all spending in USD</li>
+<li>Report to family on spending (they want CNY equivalent)</li>
+</ol>
+<p><strong>Finrup Helps</strong>: Calculate how much USD spending costs in CNY for family reporting. Goal tracking in multiple currencies for major purchases.</p>
+<h3 id="scenario-4-investor-with-currency-diversification">Scenario 4: Investor with Currency Diversification</h3>
+<p><strong>Profile</strong>: Emma invests across global markets</p>
+<p><strong>Setup in Finrup</strong>:</p>
+<ul>
+<li>USD Account: Primary checking &amp; US investments</li>
+<li>EUR Account: European investments</li>
+<li>GBP Account: UK investments</li>
+<li>JPY Account: Japanese market exposure</li>
+</ul>
+<p><strong>Investment Tracking</strong>:</p>
+<ol>
+<li>Track investment purchases in native currency</li>
+<li>Note exchange rates used for each buy</li>
+<li>Calculate returns in both native and home currency</li>
+<li>Rebalance based on currency exposure</li>
+<li>Plan tax implications of currency gains/losses</li>
+</ol>
+<p><strong>Advanced Feature</strong>: Use Finrup’s goals feature to track target allocation percentages across currencies.</p>
+<h2 id="tax-implications-of-multi-currency-management">Tax Implications of Multi-Currency Management</h2>
+<h3 id="important-considerations">Important Considerations</h3>
+<p><strong>Disclaimer</strong>: Consult with a tax professional for your specific situation. General guidelines:</p>
+<p><strong>Currency Gains/Losses</strong></p>
+<ul>
+<li>Currency appreciation may be taxable</li>
+<li>Depends on jurisdiction and amount</li>
+<li>Keep detailed records of all exchanges</li>
+<li>Document rates and dates</li>
+</ul>
+<p><strong>Foreign Account Reporting</strong></p>
+<ul>
+<li>Many countries require reporting foreign accounts over certain thresholds</li>
+<li>FBAR in US (accounts over $10,000)</li>
+<li>Similar requirements in other countries</li>
+</ul>
+<p><strong>Income Conversion</strong></p>
+<ul>
+<li>Usually converted at rate on date received</li>
+<li>Document the rate used</li>
+<li>Maintain records for audit purposes</li>
+</ul>
+<p><strong>Business Expenses</strong></p>
+<ul>
+<li>Convert at rate on transaction date</li>
+<li>Some flexibility in methodology</li>
+<li>Consistency is key</li>
+</ul>
+<h3 id="how-finrup-helps-with-taxes">How Finrup Helps with Taxes</h3>
+<p><strong>Export Capabilities</strong>:</p>
+<ul>
+<li>CSV exports with all transaction details</li>
+<li>Include conversion rates used</li>
+<li>Filter by date range for tax year</li>
+<li>Separate by account/currency</li>
+<li>iCloud sync keeps data accessible across devices</li>
+</ul>
+<p><strong>Documentation</strong>:</p>
+<ul>
+<li>Transaction notes for detailed records</li>
+<li>Historical conversion rates</li>
+<li>Account balance history</li>
+<li>Cross-currency transfer audit trail</li>
+</ul>
+<h2 id="tools-and-services-for-multi-currency-management">Tools and Services for Multi-Currency Management</h2>
+<h3 id="recommended-currency-exchange-services">Recommended Currency Exchange Services</h3>
+<p><strong>For Personal Use</strong>:</p>
+<ul>
+<li><strong>Wise</strong> (formerly TransferWise): Best rates, transparent fees</li>
+<li><strong>Revolut</strong>: Good for frequent travelers, holds multiple currencies</li>
+<li><strong>OFX</strong>: Better for larger amounts</li>
+<li><strong>Your Local Bank</strong>: For official documentation needs</li>
+</ul>
+<p><strong>For Business</strong>:</p>
+<ul>
+<li><strong>Payoneer</strong>: Good for receiving international payments</li>
+<li><strong>WorldFirst</strong>: Competitive for business transfers</li>
+<li><strong>Traditional Banks</strong>: When you need paper trails and history</li>
+</ul>
+<h3 id="exchange-rate-tracking-resources">Exchange Rate Tracking Resources</h3>
+<ul>
+<li><strong>XE.com</strong>: Real-time rates and historical data</li>
+<li><strong>Google Finance</strong>: Quick rate checks</li>
+<li><strong>OANDA</strong>: Professional-grade tracking</li>
+<li><strong>Central Bank Websites</strong>: Official rates for tax purposes</li>
+</ul>
+<h3 id="integration-with-finrup">Integration with Finrup</h3>
+<p>While Finrup doesn’t automatically fetch rates (by privacy design), you can:</p>
+<ol>
+<li>Check current rate on XE.com or Google</li>
+<li>Enter the rate in Finrup when making transfer</li>
+<li>System caches for future use</li>
+<li>Update anytime rates change significantly</li>
+</ol>
+<h2 id="common-multi-currency-mistakes-to-avoid">Common Multi-Currency Mistakes to Avoid</h2>
+<h3 id="mistake-1-not-tracking-small-transactions">Mistake #1: Not Tracking Small Transactions</h3>
+<p><strong>The Problem</strong>: “It’s just $20, I’ll remember”
+<strong>The Reality</strong>: Small transactions add up to budget chaos
+<strong>The Solution</strong>: Track every transaction, regardless of currency or amount</p>
+<h3 id="mistake-2-converting-too-frequently">Mistake #2: Converting Too Frequently</h3>
+<p><strong>The Problem</strong>: Every conversion costs money in fees and spreads
+<strong>The Reality</strong>: Unnecessary conversions can eat 3-5% of your money
+<strong>The Solution</strong>: Plan conversions strategically, convert larger amounts less often</p>
+<h3 id="mistake-3-ignoring-exchange-rate-trends">Mistake #3: Ignoring Exchange Rate Trends</h3>
+<p><strong>The Problem</strong>: Converting whenever without watching rates
+<strong>The Reality</strong>: Poor timing can cost hundreds on large transfers
+<strong>The Solution</strong>: Set rate alerts, track trends, convert during favorable periods</p>
+<h3 id="mistake-4-keeping-all-money-in-one-currency">Mistake #4: Keeping All Money in One Currency</h3>
+<p><strong>The Problem</strong>: 100% exposure to that currency’s fluctuations
+<strong>The Reality</strong>: Currency depreciation directly impacts your wealth
+<strong>The Solution</strong>: Diversify across currencies based on your needs</p>
+<h3 id="mistake-5-using-airport-currency-exchange">Mistake #5: Using Airport Currency Exchange</h3>
+<p><strong>The Problem</strong>: Convenience of airport kiosks
+<strong>The Reality</strong>: Worst rates available, often 5-10% markup
+<strong>The Solution</strong>: Get local currency from ATMs or plan ahead</p>
+<h3 id="mistake-6-not-documenting-conversion-rates">Mistake #6: Not Documenting Conversion Rates</h3>
+<p><strong>The Problem</strong>: “I converted some money last month, but I don’t remember the rate”
+<strong>The Reality</strong>: Creates tax headaches and budget confusion
+<strong>The Solution</strong>: Finrup automatically tracks rates for every transfer</p>
+<h3 id="mistake-7-accepting-dcc-dynamic-currency-conversion">Mistake #7: Accepting DCC (Dynamic Currency Conversion)</h3>
+<p><strong>The Problem</strong>: Merchant offers to charge in your home currency
+<strong>The Reality</strong>: Terrible exchange rates hidden in “convenience”
+<strong>The Solution</strong>: Always pay in local currency, let your card/bank do conversion</p>
+<h2 id="multi-currency-budgeting-best-practices">Multi-Currency Budgeting Best Practices</h2>
+<h3 id="set-budgets-in-primary-currency">Set Budgets in Primary Currency</h3>
+<p>Even with multiple currency accounts, set budget limits in one primary currency:</p>
+<ul>
+<li>Easier to track overall spending</li>
+<li>Consistent month-to-month comparison</li>
+<li>Clearer picture of financial health</li>
+<li>Simplifies goal tracking</li>
+</ul>
+<p><strong>Finrup Approach</strong>: View overall spending in primary currency while maintaining individual account currencies.</p>
+<h3 id="review-currency-allocation-monthly">Review Currency Allocation Monthly</h3>
+<p>Ask yourself:</p>
+<ul>
+<li>Do I have the right balance across currencies?</li>
+<li>Have exchange rates significantly changed?</li>
+<li>Should I rebalance for upcoming needs?</li>
+<li>Are conversion costs optimized?</li>
+</ul>
+<h3 id="plan-for-currency-buffer">Plan for Currency Buffer</h3>
+<p>Maintain extra cushion in accounts you use most:</p>
+<ul>
+<li>Avoids emergency conversions at bad rates</li>
+<li>Provides flexibility for rate timing</li>
+<li>Reduces stress during transitions</li>
+<li>Covers unexpected expenses</li>
+</ul>
+<h3 id="track-effective-exchange-rates">Track Effective Exchange Rates</h3>
+<p>Note the actual rate you receive (including all fees):</p>
+<pre><code>Bank Rate: 1.00 USD = 0.92 EUR
+Fee: $15
+Amount: $1,000
+Received: €905
+Effective Rate: 0.905 EUR per USD
+</code></pre>
+<p>Record the effective rate in Finrup for accurate tracking.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<p><strong>Q: Does Finrup automatically update exchange rates?</strong>
+A: No. By design, you enter rates manually. This ensures you use the actual rate you received from your bank or service, and maintains developer privacy (your data stays in your iCloud).</p>
+<p><strong>Q: Can I see my total net worth in one currency?</strong>
+A: Yes, you can view your portfolio converted to a primary currency on the dashboard while keeping individual accounts in their native currencies.</p>
+<p><strong>Q: How often should I update conversion rates?</strong>
+A: Update when you actually make a conversion. For planning, update weekly if rates are volatile, monthly otherwise.</p>
+<p><strong>Q: Can Finrup track cryptocurrency?</strong>
+A: Yes! Set up accounts for each cryptocurrency and track them like any other currency. Track conversion to fiat currencies as transfers.</p>
+<p><strong>Q: What’s the best way to handle credit card transactions in foreign currencies?</strong>
+A: Record the transaction in the currency you were charged. Note the foreign transaction fee if applicable. Your statement will show the final amount.</p>
+<p><strong>Q: How do I handle purchases where I’m not sure of the conversion rate?</strong>
+A: Log the transaction in the currency it was charged. When your statement arrives, adjust if needed or note the effective rate received.</p>
+<p><strong>Q: Can I change an account’s currency after creation?</strong>
+A: No, currency is fundamental to the account. Instead, create a new account in the desired currency and transfer funds, which properly documents the conversion.</p>
+<p><strong>Q: How does Finrup handle expenses split across currencies?</strong>
+A: Make the purchase in one currency, then note the breakdown. Or create two transactions (one per currency) with notes linking them.</p>
+<h2 id="conclusion-mastering-multi-currency-money-management">Conclusion: Mastering Multi-Currency Money Management</h2>
+<p>Managing finances across multiple currencies doesn’t have to be complicated. With the right strategies and tools like Finrup, you can:</p>
+<p>✅ Track spending across all your currencies
+✅ Optimize exchange timing and minimize fees
+✅ Maintain clear records for tax purposes
+✅ Visualize your complete financial picture
+✅ Make informed decisions about currency allocation
+✅ Completely free with no ads</p>
+<p>Whether you’re a digital nomad, expat, frequent traveler, or international business owner, Finrup’s multi-currency features give you the control and clarity you need. And it’s all available for free.</p>
+<p><strong>Ready to simplify your multi-currency finances?</strong></p>
+<p>Download Finrup today:</p>
+<ul>
+<li><a href="https://apps.apple.com/in/app/finrup/id6752817572">Get Finrup on App Store</a> - Completely free on iPhone, iPad, Mac, and Vision Pro</li>
+</ul>
+<p>Take control of your international finances with confidence.</p>
+<hr>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="/tech/finrup-expense-tracking-guide/">How to Track Expenses with Finrup</a></li>
+<li><a href="/tech/budgeting-tips-2025/">Budgeting tips for Finrup 3.0</a></li>
+<li><a href="/tech/budgeting-feature-finrup/">Setting Up Your First Budget in Finrup</a></li>
+<li><a href="/tech/finrup-vs-ynab/">Finrup vs. Other Finance Apps</a></li>
+</ul>
+<p><em>Questions about multi-currency management or Finrup? Contact support at <a href="mailto:finrup@amritghimire.com">finrup@amritghimire.com</a></em></p>
+</div><div class="after" data-pagefind-ignore data-astro-cid-km42ov5h><p data-astro-cid-km42ov5h><a href="/apps/finrup/" data-astro-cid-km42ov5h>About Finrup, with help and more guides</a></p><ul aria-label="Tags" data-astro-cid-km42ov5h><li data-astro-cid-km42ov5h><a href="/tag/finrup/" data-astro-cid-km42ov5h>Finrup</a></li><li data-astro-cid-km42ov5h><a href="/tag/multi-currency/" data-astro-cid-km42ov5h>multi currency</a></li><li data-astro-cid-km42ov5h><a href="/tag/international-finance/" data-astro-cid-km42ov5h>international finance</a></li><li data-astro-cid-km42ov5h><a href="/tag/travel/" data-astro-cid-km42ov5h>travel</a></li></ul></div></div></section></article><section class="row strong" data-astro-cid-icvr3q5l><h2 data-astro-cid-icvr3q5l="true">More posts</h2><div class="side" data-astro-cid-icvr3q5l><a href="/category/tech/" data-astro-cid-km42ov5h>See all</a><a class="feed" href="/feed-tech.xml" data-astro-cid-km42ov5h>RSS feed</a></div><div class="detail" data-astro-cid-icvr3q5l><ul data-astro-cid-5t6mlxd4><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/budgeting-tips-2025/" lang="en" data-astro-cid-5t6mlxd4>20 practical budgeting tips for Finrup 3.0</a><p class="soft" data-astro-cid-5t6mlxd4>Newer, 15 January 2025</p></li><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/finrup-vs-mint/" lang="en" data-astro-cid-5t6mlxd4>Finrup vs Mint: Which Budget App is Better? 2025 Comparison</a><p class="soft" data-astro-cid-5t6mlxd4>Older, 14 January 2025</p></li></ul></div></section></main><footer data-astro-cid-hkbrpulz><form action="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" method="post" target="_blank" data-astro-cid-hkbrpulz><h2 data-astro-cid-hkbrpulz>New posts by email</h2><label for="email" data-astro-cid-hkbrpulz>Your email</label><input id="email" type="email" name="email" required autocomplete="email" data-astro-cid-hkbrpulz><div class="choices" data-astro-cid-hkbrpulz><button type="submit" formaction="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" data-astro-cid-hkbrpulz>All posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/NVlWWXpGOFNhQm1NU2ZWVTIwc24zRzBxMHN5VVFOcFBzTkVuWUxDekJqei8vNnFETzNSdUNKc29VeW9xeTZWWTVFcHQvWmRwRURhNjM1b1RPQWd4a3lwdjYrTXVVaE50QXp6YzcxVlZLVG02VlJJdjhpOGxDTVhtQ3hJN1ovYWZ8SHVZUDFkUFJreXc0TzlRcThac0FrK21qcnRHaGloZWoxaE5rZlNta1ZHaz0=/8" data-astro-cid-hkbrpulz>Tech posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/K2NreWMwZC9SelN1ak5nVjdwOUh3OW5ZWGNZTm1EdS8wZVhrOFVjY1hwYTVHbnFZdnl2NDBHSFFhV1pmWW1uYnNaNGRKUnR6bGtTRjMvTW4yQzdDb1dubEdBUHd3OU56N1A2cmhRaHljUzJMYVdlT2ozSGVrY1VoakIyR2VRZnV8a3M3M29TN0sxYjljS2xEaVFmQkF2OVlQSEJrYUZhcjU2SWJVbnlzdE04cz0=/8" data-astro-cid-hkbrpulz>Literature</button></div><p class="soft" data-astro-cid-hkbrpulz>Sent by <a href="https://follow.it" data-astro-cid-hkbrpulz>follow.it</a>, which opens in a new tab.</p></form><ul aria-label="Contact" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="mailto:contact_me@amritghimire.com" data-astro-cid-hkbrpulz>Email</a></li><li data-astro-cid-hkbrpulz><a href="https://github.com/amritghimire" data-astro-cid-hkbrpulz>GitHub</a></li><li data-astro-cid-hkbrpulz><a href="https://www.linkedin.com/in/iamritghimire/" data-astro-cid-hkbrpulz>LinkedIn</a></li></ul><ul aria-label="App help" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/apps/finrup/#help" data-astro-cid-hkbrpulz>Finrup help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biznava/#help" data-astro-cid-hkbrpulz>BizNava help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biblioform/#help" data-astro-cid-hkbrpulz>Biblioform help</a></li></ul><ul aria-label="RSS feeds" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/feed.xml" data-astro-cid-hkbrpulz>All posts RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-tech.xml" data-astro-cid-hkbrpulz>Tech RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-literature.xml" data-astro-cid-hkbrpulz>Literature RSS</a></li></ul><ul aria-label="Policies" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/privacy.html" data-astro-cid-hkbrpulz>Site privacy</a></li><li data-astro-cid-hkbrpulz><a href="/finrup.html" data-astro-cid-hkbrpulz>Finrup privacy</a></li><li data-astro-cid-hkbrpulz><a href="/biznava.html" data-astro-cid-hkbrpulz>BizNava privacy</a></li><li data-astro-cid-hkbrpulz><a href="/terms.html" data-astro-cid-hkbrpulz>BizNava terms</a></li><li data-astro-cid-hkbrpulz><a href="/biblioform.html" data-astro-cid-hkbrpulz>Biblioform privacy</a></li></ul></footer></body></html>

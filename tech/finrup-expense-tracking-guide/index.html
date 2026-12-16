@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-hkbrpulz><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to track expenses in Finrup | Amrit Ghimire</title><meta name="description" content="Choose between a receipt, a bank message, Siri and manual entry, then check which account and category changed."><meta name="theme-color" content="#d6e4ec"><link rel="canonical" href="https://amritghimire.com/tech/finrup-expense-tracking-guide/"><meta property="og:title" content="How to track expenses in Finrup | Amrit Ghimire"><meta property="og:description" content="Choose between a receipt, a bank message, Siri and manual entry, then check which account and category changed."><meta property="og:type" content="article"><meta property="og:url" content="https://amritghimire.com/tech/finrup-expense-tracking-guide/"><meta property="og:image" content="https://amritghimire.com/img/amrit.webp"><meta property="og:site_name" content="Amrit Ghimire"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico"><link rel="preload" href="/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: All posts" href="/feed.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Tech" href="/feed-tech.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Literature" href="/feed-literature.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amrit Ghimire","alternateName":"Amrit Ghimire, Ranjit","url":"https://amritghimire.com","image":"https://amritghimire.com/img/amrit.webp","jobTitle":"Software Engineer","sameAs":["https://github.com/amritghimire","https://www.linkedin.com/in/iamritghimire/","https://keybase.io/amritghimire"]}</script><style>.title[data-astro-cid-5t6mlxd4]{font-size:var(--size-entry)}li[data-astro-cid-5t6mlxd4]+li[data-astro-cid-5t6mlxd4]{margin-top:.875rem}p[data-astro-cid-5t6mlxd4]{font-size:var(--size-small)}
+.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0, 5fr) minmax(0, 7fr) var(--portrait);align-items:baseline;gap:.5rem clamp(1.5rem,3vw,3rem);padding-block:1.125rem 1.375rem;display:grid;position:relative}.detail[data-astro-cid-icvr3q5l]:has(:is(.cover,.screens)){align-self:start}.row[data-astro-cid-icvr3q5l]:before{border-top:1px solid var(--rule);content:"";position:absolute;inset:0 0 auto}.strong[data-astro-cid-icvr3q5l]:before{border-color:var(--ink)}h1[data-astro-cid-icvr3q5l],h2[data-astro-cid-icvr3q5l]{font-size:var(--size-title);letter-spacing:-.01em;overflow-wrap:break-word;text-wrap:balance;line-height:1.15}[data-astro-cid-icvr3q5l]:lang(ne){letter-spacing:0;line-height:1.4}.side[data-astro-cid-icvr3q5l]{font-size:var(--size-small);grid-area:1/3;font-style:italic}@media (width<=52rem){.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0,1fr)}.side[data-astro-cid-icvr3q5l]{grid-area:auto;margin-bottom:.5rem}}@media (prefers-reduced-motion:no-preference){.row[data-astro-cid-icvr3q5l]:before{transform-origin:0;animation:.9s cubic-bezier(.16,1,.3,1) backwards rule}.row[data-astro-cid-icvr3q5l]:nth-of-type(2):before{animation-delay:90ms}.row[data-astro-cid-icvr3q5l]:nth-of-type(3):before{animation-delay:.18s}.row[data-astro-cid-icvr3q5l]:nth-of-type(4):before{animation-delay:.27s}.row[data-astro-cid-icvr3q5l]:nth-of-type(n+5):before{animation-delay:.36s}@keyframes rule{0%{transform:scaleX(0)}}}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.BN7hftjh.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.Dpl8O0n8.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.JSo3m7qk.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.BgfF-LP5.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-normal.Ca2un1sK.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.DJZH_-Os.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.D-pV9WPi.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.DQHYMJ_v.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.CF5WPSRu.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-italic.22z0lqHR.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-italic.XcTTAwq1.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--sheet:#d6e4ec;--ink:#16294a;--ink-soft:#3b5578;--rule:#8fa9bf;--margin:clamp(1rem, 4.5vw, 4rem);--portrait:clamp(6.25rem, 10vw, 8.5rem);--size-small:1.0625rem;--size-body:1.25rem;--size-entry:clamp(1.375rem, 1.2rem + .5vw, 1.625rem);--size-letter:clamp(1.4375rem, 1.15rem + 1.1vw, 1.875rem);--size-title:clamp(1.875rem, 1.45rem + 1.7vw, 2.75rem);accent-color:var(--ink);caret-color:var(--ink);scrollbar-color:var(--rule) var(--sheet)}*,:before,:after{box-sizing:border-box}body{max-width:96rem;padding:0 var(--margin);color:var(--ink);font:400 var(--size-body) / 1.45 "Tiro Devanagari Hindi", serif;font-synthesis:none;margin:0 auto}html{background:var(--sheet);-webkit-text-size-adjust:100%}h1,h2,p,ul{font-size:inherit;margin:0;padding:0;font-weight:400}p{text-wrap:pretty}ul{list-style:none}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}::selection{background:var(--ink);color:var(--sheet)}:focus-visible{outline:2px solid var(--ink);outline-offset:4px}.soft{color:var(--ink-soft)}input{border:1px solid var(--ink);width:100%;color:inherit;font:inherit;background:0 0;border-radius:0;padding:.5rem .75rem}button{border:1px solid var(--ink);color:inherit;font:inherit;cursor:pointer;background:0 0;border-radius:0;padding:.5rem .75rem}button:hover,button:active{background:var(--ink);color:var(--sheet)}.links{flex-wrap:wrap;gap:.25rem 1.5rem;display:flex}p+.links{margin-top:.5rem}p+.lead{font-size:var(--size-entry);margin-top:1rem}.lines li+li,.lines+p{margin-top:.5rem}.prose{overflow-wrap:break-word;line-height:1.6}.prose>:first-child{margin-top:0}.prose :is(p,ul,ol,pre,table,blockquote){margin:0 0 1.25rem}.prose :is(h2,h3,h4){text-wrap:balance;margin:2.75rem 0 .75rem;font-size:clamp(1.625rem,1.5rem + .5vw,1.875rem);font-weight:400;line-height:1.3}.prose :is(h3,h4){font-size:var(--size-entry);margin-top:2rem}.prose h4{font-style:italic}.prose strong{font-style:italic;font-weight:400}.prose :is(ul,ol){padding-left:1.25em}.prose ul{list-style:outside}.prose li{margin-bottom:.375rem}.prose li::marker{color:var(--ink-soft)}.prose :is(li>p,li>ul,li>ol){margin-bottom:.375rem}.prose img{width:auto;max-width:100%;height:auto;max-height:34rem;margin-block:2rem;display:block}.prose table{border-collapse:collapse;font-size:var(--size-small);display:block;overflow-x:auto}.prose :is(th,td){border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;padding:.5rem 1.5rem .5rem 0;font-weight:400}.prose :is(th,td):last-child{padding-right:0}@media (width<=30rem){.prose :is(th,td):not(:last-child){padding-right:.75rem}}.prose th{border-color:var(--ink);font-style:italic}.prose :is(code,pre){font-family:ui-monospace,SF Mono,Menlo,Consolas,monospace;font-size:.85em}.prose pre{border:1px solid var(--rule);padding:1rem;overflow-x:auto}.prose pre code{font-size:inherit}.prose hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}.prose blockquote{color:var(--ink-soft);padding-left:1.5rem}.poem{text-wrap:wrap;font-size:clamp(1.1875rem,1rem + .9vw,1.625rem);line-height:1.9}.poem p{text-wrap:wrap;margin-bottom:1.5em}.poem:lang(ne) strong{font-style:normal}.line{text-indent:-2em;padding-left:2em;display:block}.byline{color:var(--ink-soft);font-size:var(--size-small)}.byline :is(strong,em){font-style:normal}.skip[data-astro-cid-hkbrpulz]{position:absolute;top:.5rem;transform:translateY(-200%)}.skip[data-astro-cid-hkbrpulz]:focus{transform:none}header[data-astro-cid-hkbrpulz]{font-size:var(--size-small);flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;padding-block:1.5rem;display:flex}nav[data-astro-cid-hkbrpulz]{gap:clamp(1rem,2.5vw,2rem);display:flex}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{outline-offset:0;padding-block:.625rem;text-decoration:none}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]:hover,nav[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz][aria-current]{text-decoration:underline 1px}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{vertical-align:-.2em;display:none}.search[data-astro-cid-hkbrpulz][aria-current] svg[data-astro-cid-hkbrpulz]{border-bottom:1px solid}footer[data-astro-cid-hkbrpulz]{border-top:1px solid var(--ink);font-size:var(--size-small);grid-template-columns:1.6fr repeat(4,auto);gap:2.5rem clamp(1.5rem,3.5vw,4rem);margin-top:clamp(4rem,9vw,7rem);padding-block:2rem 3.5rem;display:grid}form[data-astro-cid-hkbrpulz]{gap:.75rem;max-width:26rem;display:grid}h2[data-astro-cid-hkbrpulz]{font-size:var(--size-entry)}label[data-astro-cid-hkbrpulz]{margin-bottom:-.5rem}.choices[data-astro-cid-hkbrpulz]{flex-wrap:wrap;gap:.5rem;display:flex}footer[data-astro-cid-hkbrpulz] li[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.25rem;display:inline-block}@media (width<=30rem){header[data-astro-cid-hkbrpulz]{gap:0 .375rem;font-size:.9375rem}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.75rem}nav[data-astro-cid-hkbrpulz]{gap:clamp(.4rem,8vw - 1.4rem,1rem)}.search[data-astro-cid-hkbrpulz]{margin:0 -.8125rem 0 -.4rem;padding-inline:.8125rem}.search[data-astro-cid-hkbrpulz] span[data-astro-cid-hkbrpulz]{display:none}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{display:inline}}@media (width<=23rem){header[data-astro-cid-hkbrpulz]{font-size:.875rem}}@media (width<=60rem){footer[data-astro-cid-hkbrpulz]{grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr))}form[data-astro-cid-hkbrpulz]{grid-column:1/-1}}
+time[data-astro-cid-km42ov5h],time[data-astro-cid-km42ov5h]+a[data-astro-cid-km42ov5h],.feed[data-astro-cid-km42ov5h]{display:block}.cover[data-astro-cid-km42ov5h]{width:auto;max-width:100%;height:auto;max-height:32rem;margin-block:.5rem 2rem;display:block}.after[data-astro-cid-km42ov5h]{gap:.75rem;margin-top:3rem;display:grid}.after[data-astro-cid-km42ov5h] ul[data-astro-cid-km42ov5h]{font-size:var(--size-small);flex-wrap:wrap;gap:.25rem 1.25rem;display:flex}
+</style></head><body data-astro-cid-hkbrpulz><a class="skip" href="#main" data-astro-cid-hkbrpulz>Skip to content</a><header data-astro-cid-hkbrpulz><a href="/" data-astro-cid-hkbrpulz>Amrit Ghimire, Ranjit</a><nav aria-label="Main" data-astro-cid-hkbrpulz><a href="/apps/" data-astro-cid-hkbrpulz>Apps</a><a href="/posts/" aria-current="true" data-astro-cid-hkbrpulz>Writing</a><a href="/about/" data-astro-cid-hkbrpulz>About</a><a class="search" href="/search/" aria-label="Search" data-astro-cid-hkbrpulz><span data-astro-cid-hkbrpulz>Search</span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" data-astro-cid-hkbrpulz><circle cx="7.5" cy="7.5" r="5.5" data-astro-cid-hkbrpulz></circle><path d="m11.6 11.6 5 5" data-astro-cid-hkbrpulz></path></svg></a></nav></header><main id="main" data-astro-cid-hkbrpulz><article data-pagefind-body data-pagefind-meta="lang:en" data-astro-cid-km42ov5h><section class="row" data-astro-cid-icvr3q5l><h1 lang="en" data-astro-cid-icvr3q5l="true">How to track expenses in Finrup</h1><div class="side" data-astro-cid-icvr3q5l><time datetime="2025-01-15" data-pagefind-ignore data-astro-cid-km42ov5h>15 January 2025</time><a href="/category/tech/" data-pagefind-ignore data-astro-cid-km42ov5h>Tech</a></div><div class="detail" data-astro-cid-icvr3q5l><div class="prose" lang="en" data-astro-cid-km42ov5h><p>You’ve just paid Rs 850 for groceries. How do you record it before you forget? Here are four ways to capture the same purchase in <a href="/tech/finrup-3/">Finrup 3.0</a>. Pick one per payment.</p>
+<ul>
+<li><strong>Bank message</strong> — Use the payment message and check the purchase amount against the receipt. The available balance in the message is a different number.</li>
+<li><strong>Receipt</strong> — Use the receipt when you want to check the merchant or total. Make sure you record the final amount after discounts.</li>
+<li><strong>Siri</strong> — Use the Finrup expense shortcut when your hands are full. Check which account Siri matched, especially if two accounts have similar names.</li>
+<li><strong>Manual entry</strong> — For cash, enter 850, choose your cash account and select Groceries.</li>
+</ul>
+<p>Apple Intelligence features depend on device and language support. After saving, find the purchase in Transactions and check that it appears once as an expense. Then <a href="/tech/budgeting-feature-finrup/">check the remaining grocery budget</a>.</p>
+<h2 id="why-track-expenses">Why Track Expenses?</h2>
+<p>Before diving into the how-to, let’s understand why expense tracking matters:</p>
+<ul>
+<li><strong>Financial awareness</strong>: Know exactly where your money goes</li>
+<li><strong>Budget optimization</strong>: Identify areas to cut unnecessary spending</li>
+<li><strong>Goal achievement</strong>: Save for specific targets with data-driven decisions</li>
+<li><strong>Tax preparation</strong>: Keep organized records for deductions and reporting</li>
+<li><strong>Peace of mind</strong>: Eliminate financial anxiety with clear visibility</li>
+</ul>
+<h2 id="getting-started-with-finrup">Getting Started with Finrup</h2>
+<h3 id="installation">Installation</h3>
+<p>Finrup is available on multiple Apple platforms:</p>
+<ul>
+<li><strong>iOS/iPadOS</strong>: Download from the App Store on your iPhone or iPad</li>
+<li><strong>macOS</strong>: Get it from the Mac App Store for native desktop experience</li>
+<li><strong>visionOS</strong>: Available on Vision Pro</li>
+</ul>
+<p><a href="https://apps.apple.com/in/app/finrup/id6752817572">Download Finrup</a> - Completely free with no ads or in-app purchases.</p>
+<h3 id="initial-setup">Initial Setup</h3>
+<p>When you first launch Finrup, the setup process is intuitive:</p>
+<ol>
+<li><strong>Create Your Profile</strong>: Set up your personal or business profile</li>
+<li><strong>Choose Your Currency</strong>: Select your primary currency (supports 150+ currencies worldwide)</li>
+<li><strong>Add Accounts</strong>: Connect your bank accounts, credit cards, cash, and investment accounts</li>
+<li><strong>Set Up Categories</strong>: Use default categories or create custom ones for your lifestyle</li>
+</ol>
+<p>Finrup provides initial category suggestions to help you get started quickly.</p>
+<h2 id="core-features-for-expense-tracking">Core Features for Expense Tracking</h2>
+<h3 id="1-quick-transaction-entry">1. Quick Transaction Entry</h3>
+<p>The fastest way to track expenses is crucial for maintaining consistency. Finrup offers multiple methods:</p>
+<p><strong>Manual Entry (Traditional Method)</strong></p>
+<ul>
+<li>Open the app and tap the “+” button</li>
+<li>Select transaction type (Expense, Income, or Transfer)</li>
+<li>Choose the account</li>
+<li>Enter the amount</li>
+<li>Select category and subcategory</li>
+<li>Add notes (optional but recommended)</li>
+<li>Save</li>
+</ul>
+<p><strong>Siri voice entry</strong></p>
+<p><a href="/tech/siri-shortcuts-expense-tracking/">Enable Siri for your profile</a> and say “Hey Siri, add expense in Finrup.” Supply the missing details when prompted.</p>
+<p><strong>Keyboard Shortcuts (Mac)</strong></p>
+<ul>
+<li>⌘N: New transaction</li>
+<li>⌘F: Search transactions</li>
+</ul>
+<p><strong>Widgets</strong>
+Add home screen widgets with quick-launch buttons to open add expense, add income, or add transfer screens instantly.</p>
+<p><img loading="lazy" width="313" height="680" src="/img/posts/tech/finrup/finrup-expense-tracker-hero.jpg" alt="Finrup Expense Tracking Interface"></p>
+<h3 id="2-smart-categorization">2. Smart Categorization</h3>
+<p>Finrup’s categorization system helps you stay organized:</p>
+<ul>
+<li><strong>Initial suggestions</strong>: Get starting category recommendations</li>
+<li><strong>Custom categories</strong>: Create unlimited categories and subcategories that match your lifestyle</li>
+<li><strong>Recurring detection</strong>: Finrup can identify potential recurring transactions</li>
+<li><strong>Color coding</strong>: Visual organization makes reports more intuitive</li>
+</ul>
+<p>Example categories:</p>
+<ul>
+<li><strong>Essentials</strong>: Groceries, Utilities, Rent, Transportation</li>
+<li><strong>Lifestyle</strong>: Dining Out, Entertainment, Shopping, Travel</li>
+<li><strong>Financial</strong>: Investments, Savings, Insurance, Taxes</li>
+<li><strong>Business</strong>: Office Supplies, Software, Marketing, Equipment</li>
+</ul>
+<p><img loading="lazy" width="313" height="680" src="/img/posts/tech/finrup/finrup-categories.jpg" alt="Finrup Categories Organization"></p>
+<h3 id="3-multi-account-management">3. Multi-Account Management</h3>
+<p>Modern financial life involves multiple accounts. Finrup handles them effortlessly:</p>
+<ul>
+<li><strong>Unlimited accounts</strong>: Add as many accounts as you need</li>
+<li><strong>Different types</strong>: Checking, Savings, Credit Cards, Cash, Investment, Loans</li>
+<li><strong>Real-time balances</strong>: See updated balances across all accounts</li>
+<li><strong>Account transfers</strong>: Move money between accounts with proper tracking</li>
+<li><strong>Multi-currency support</strong>: Perfect for international banking or travel</li>
+</ul>
+<h3 id="4-multi-currency-transfers">4. Multi-Currency Transfers</h3>
+<p>For those who deal with multiple currencies, Finrup now offers advanced currency conversion tracking:</p>
+<ul>
+<li><strong>Automatic conversion rates</strong>: Cache and reuse conversion rates</li>
+<li><strong>Bi-directional calculation</strong>: Update either the conversion rate or destination amount</li>
+<li><strong>Historical tracking</strong>: See what rate you used for each transfer</li>
+<li><strong>Perfect for</strong>: Travelers, expats, international businesses, cryptocurrency investors</li>
+</ul>
+<p>Example: Transfer $1,000 USD to EUR account with automatic conversion rate calculation and storage for future transfers.</p>
+<p><img loading="lazy" width="313" height="680" src="/img/posts/tech/finrup/finrup-dashboard.jpg" alt="Finrup Dashboard Overview"></p>
+<h2 id="advanced-expense-tracking-features">Advanced Expense Tracking Features</h2>
+<h3 id="recurring-transactions">Recurring Transactions</h3>
+<p>Set it and forget it:</p>
+<ul>
+<li><strong>Automatic entries</strong>: Bills, subscriptions, rent, salary</li>
+<li><strong>Flexible schedules</strong>: Daily, weekly, monthly, yearly, or custom</li>
+<li><strong>Bill reminders</strong>: Never miss a payment</li>
+<li><strong>Edit individual occurrences</strong>: Skip or modify specific instances</li>
+<li><strong>Subscription tracking</strong>: Monitor all your recurring expenses in one place</li>
+</ul>
+<h3 id="transaction-search-and-filters">Transaction Search and Filters</h3>
+<p>Find any transaction instantly:</p>
+<ul>
+<li><strong>Full-text search</strong>: Search notes, amounts, categories</li>
+<li><strong>Date ranges</strong>: Find transactions within specific periods</li>
+<li><strong>Category filters</strong>: View all expenses in a specific category</li>
+<li><strong>Account filters</strong>: See transactions from particular accounts</li>
+<li><strong>Spotlight integration (Mac)</strong>: Search from anywhere on your Mac</li>
+</ul>
+<h3 id="notes-and-details">Notes and Details</h3>
+<p>Context matters in expense tracking:</p>
+<ul>
+<li><strong>Add notes</strong>: Remember why you made a purchase</li>
+<li><strong>Detailed descriptions</strong>: Optional second field for extended notes</li>
+<li><strong>Search by notes</strong>: Find transactions by description</li>
+<li><strong>Tax categorization</strong>: Mark expenses for tax purposes in notes</li>
+</ul>
+<h2 id="reports-and-analytics">Reports and Analytics</h2>
+<p>Understanding your spending patterns is where expense tracking pays off:</p>
+<h3 id="dashboard-overview">Dashboard Overview</h3>
+<p>Your financial command center shows:</p>
+<ul>
+<li>Total balance across all accounts</li>
+<li>Recent transactions</li>
+<li>Spending by category (pie charts)</li>
+<li>Income vs. Expense comparison</li>
+<li>Month-over-month trends</li>
+</ul>
+<h3 id="category-breakdown">Category Breakdown</h3>
+<p>See exactly where your money goes:</p>
+<ul>
+<li>Visual charts for each category</li>
+<li>Percentage of total spending</li>
+<li>Compare categories side-by-side</li>
+<li>Historical trends</li>
+</ul>
+<h3 id="time-based-reports">Time-Based Reports</h3>
+<p>Analyze spending over time:</p>
+<ul>
+<li>Daily, weekly, monthly, yearly views</li>
+<li>Custom date ranges</li>
+<li>Year-over-year comparisons</li>
+<li>Seasonal spending patterns</li>
+</ul>
+<h3 id="goal-tracking">Goal Tracking</h3>
+<p>Set and monitor financial goals:</p>
+<ul>
+<li>Savings targets</li>
+<li>Debt reduction</li>
+<li>Major purchases</li>
+<li>Emergency funds</li>
+<li>Investment goals</li>
+</ul>
+<p>Visual progress indicators keep you motivated.</p>
+<h2 id="privacy-and-security">Privacy and Security</h2>
+<p>Finrup takes your financial privacy seriously:</p>
+<ul>
+<li><strong>iCloud sync</strong>: Data syncs via your iCloud account</li>
+<li><strong>Developer privacy</strong>: Developer cannot access your data</li>
+<li><strong>No tracking</strong>: No analytics, no ads, no data collection</li>
+<li><strong>Completely free</strong>: No subscription, no ads, no in-app purchases</li>
+<li><strong>Apple ecosystem</strong>: Leverages Apple’s security features</li>
+<li><strong>System security</strong>: Use iOS settings to require Face ID/Touch ID for app access</li>
+</ul>
+<p>This approach means:</p>
+<ul>
+<li>✅ Complete privacy from developer</li>
+<li>✅ Automatic sync across your Apple devices</li>
+<li>✅ Completely free with all features</li>
+<li>✅ No ads or data selling</li>
+</ul>
+<h2 id="multiple-profiles">Multiple Profiles</h2>
+<p>Separate your financial lives:</p>
+<ul>
+<li><strong>Personal finances</strong>: Your personal spending</li>
+<li><strong>Business expenses</strong>: Professional transactions</li>
+<li><strong>Family budget</strong>: Shared household expenses</li>
+<li><strong>Side hustles</strong>: Track secondary income sources</li>
+</ul>
+<p>Switch between profiles instantly with ⌘⇧P (Mac) or quick toggle on iOS.</p>
+<h2 id="widgets-for-quick-access">Widgets for Quick Access</h2>
+<h3 id="widgets-for-all-platforms">Widgets for All Platforms</h3>
+<ul>
+<li><strong>Quick-Launch Buttons</strong>: Add widgets with buttons to quickly open:
+<ul>
+<li>Add Expense screen</li>
+<li>Add Income screen</li>
+<li>Add Transfer screen</li>
+</ul>
+</li>
+<li><strong>Home Screen (iOS/iPadOS)</strong>: One-tap access to transaction entry</li>
+<li><strong>Desktop (macOS)</strong>: Quick access from your desktop</li>
+</ul>
+<h2 id="import-and-export">Import and Export</h2>
+<h3 id="importing-data">Importing Data</h3>
+<p>Migrate from other apps easily:</p>
+<ul>
+<li>CSV import from banks and other finance apps</li>
+<li>Custom mapping for different formats</li>
+<li>Bulk transaction import</li>
+<li>Account reconciliation tools</li>
+</ul>
+<h3 id="exporting-data">Exporting Data</h3>
+<p>Your data, your control:</p>
+<ul>
+<li>Export to CSV for analysis</li>
+<li>Complete backup files</li>
+<li>Selective export by date range or account</li>
+<li>Import/export for data portability</li>
+</ul>
+<h2 id="best-practices-for-effective-expense-tracking">Best Practices for Effective Expense Tracking</h2>
+<h3 id="1-track-immediately">1. Track Immediately</h3>
+<p>The best time to log an expense is right when it happens. Use Siri or quick-add features to make this effortless.</p>
+<h3 id="2-be-consistent-with-categories">2. Be Consistent with Categories</h3>
+<p>Stick to your categorization system. Consistency makes reports more meaningful.</p>
+<h3 id="3-add-meaningful-notes">3. Add Meaningful Notes</h3>
+<p>Brief notes help you remember context later. “Coffee” vs “Coffee meeting with Sarah about project” tells different stories.</p>
+<h3 id="4-review-weekly">4. Review Weekly</h3>
+<p>Set aside 10 minutes each week to review your spending, reconcile with bank statements, and adjust categories if needed.</p>
+<h3 id="5-set-realistic-budgets">5. Set Realistic Budgets</h3>
+<p>Use Finrup’s goal tracking to set achievable spending limits for each category.</p>
+<h3 id="6-use-multiple-accounts-properly">6. Use Multiple Accounts Properly</h3>
+<p>If you have a credit card, track it as a negative-balance account. This gives you accurate net worth calculations.</p>
+<h3 id="7-dont-forget-income">7. Don’t Forget Income</h3>
+<p>Track income sources too. Complete financial picture requires both sides of the equation.</p>
+<h3 id="8-leverage-automation">8. Leverage Automation</h3>
+<p>Set up recurring transactions for predictable expenses. Use Siri Shortcuts for common transaction types.</p>
+<h2 id="platform-specific-tips">Platform-Specific Tips</h2>
+<h3 id="iphoneipad-tips">iPhone/iPad Tips</h3>
+<ul>
+<li>Add Finrup widget to home screen for one-tap access</li>
+<li>Use Face ID for security without inconvenience</li>
+<li>Enable Siri suggestions for expense tracking</li>
+<li>Use share sheet to log expenses from other apps</li>
+</ul>
+<h3 id="mac-tips">Mac Tips</h3>
+<ul>
+<li>Use keyboard shortcuts for quick transaction entry</li>
+<li>Open multiple windows for comparing accounts</li>
+<li>Drag and drop functionality for efficiency</li>
+</ul>
+<h3 id="vision-pro">Vision Pro</h3>
+<ul>
+<li>Finrup works on Vision Pro for spatial computing experience</li>
+<li>Use hand gestures and eye tracking for navigation</li>
+</ul>
+<h2 id="troubleshooting-common-issues">Troubleshooting Common Issues</h2>
+<h3 id="transactions-not-appearing">Transactions Not Appearing</h3>
+<ul>
+<li>Check if you’re viewing the correct date range</li>
+<li>Verify you’re in the right profile</li>
+<li>Ensure the transaction saved properly (look for confirmation)</li>
+</ul>
+<h3 id="balance-doesnt-match-bank">Balance Doesn’t Match Bank</h3>
+<ul>
+<li>Review all transactions for the account</li>
+<li>Check for pending transactions</li>
+<li>Use the adjustment entry feature to reconcile</li>
+<li>Verify recurring transactions fired correctly</li>
+</ul>
+<h3 id="category-suggestions-not-working">Category Suggestions Not Working</h3>
+<ul>
+<li>Ensure Apple Intelligence features are enabled in Settings</li>
+<li>Add more transactions to help the system learn</li>
+<li>Check that you’re running the latest version</li>
+</ul>
+<h3 id="sync-between-devices">Sync Between Devices</h3>
+<p>Finrup syncs automatically via iCloud:</p>
+<ul>
+<li>Data syncs across all your Apple devices</li>
+<li>Developer cannot access your iCloud data</li>
+<li>Seamless experience on iPhone, iPad, Mac, and Vision Pro</li>
+</ul>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<p><strong>Q: Is Finrup free?</strong>
+A: Yes, Finrup is completely free with no ads, no in-app purchases, and all features included.</p>
+<p><strong>Q: Does Finrup connect to my bank?</strong>
+A: No. Using a bank message to record an individual purchase doesn’t give Finrup access to your bank account.</p>
+<p><strong>Q: Can I use Finrup for business expenses?</strong>
+A: Absolutely! Create a separate profile for business, and track all business-related transactions there.</p>
+<p><strong>Q: How do I handle split transactions?</strong>
+A: Enter the transaction in the primary category, then add notes about the split. Or enter multiple transactions if more precision is needed.</p>
+<p><strong>Q: What about taxes?</strong>
+A: Export your transactions to CSV at year-end for tax preparation. Use notes to mark tax-deductible expenses.</p>
+<p><strong>Q: Does my data sync between devices?</strong>
+A: Yes, via iCloud. Your data syncs automatically across all your Apple devices, and the developer cannot access it.</p>
+<p><strong>Q: Can multiple people use the same profile?</strong>
+A: Profiles are device-specific. For shared household expenses, one person manages it and shares reports, or each person maintains their own view.</p>
+<p><strong>Q: Is my data backed up?</strong>
+A: You control backups. Export backup files regularly and store them securely (iCloud Drive, encrypted USB, etc.).</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Expense tracking with Finrup combines simplicity with powerful features. Whether you’re a casual user wanting basic expense tracking or a power user managing multiple currencies and accounts, Finrup adapts to your needs.</p>
+<p>The key to successful expense tracking isn’t the tool—it’s consistency. With Finrup’s quick-entry methods, Apple Intelligence, and cross-platform availability, maintaining that consistency becomes effortless.</p>
+<p><strong>Ready to take control of your finances?</strong></p>
+<p>Download Finrup today:</p>
+<ul>
+<li><a href="https://apps.apple.com/in/app/finrup/id6752817572">Get Finrup on App Store</a> - Works on iPhone, iPad, Mac, and Vision Pro</li>
+</ul>
+<p>Start tracking, start saving, start achieving your financial goals.</p>
+<hr>
+<h2 id="related-articles">Related Articles</h2>
+<ul>
+<li><a href="/tech/budgeting-tips-2025/">Budgeting tips for Finrup 3.0</a></li>
+<li><a href="/tech/multi-currency-money-management/">Multi-Currency Money Management with Finrup</a></li>
+<li><a href="/tech/siri-shortcuts-expense-tracking/">Using Siri Shortcuts for Expense Tracking</a></li>
+<li><a href="/tech/finrup-vs-ynab/">Finrup vs. YNAB: Which Budget App is Right for You?</a></li>
+</ul>
+<p><em>Have questions about Finrup? Contact support at <a href="mailto:finrup@amritghimire.com">finrup@amritghimire.com</a></em></p>
+</div><div class="after" data-pagefind-ignore data-astro-cid-km42ov5h><p data-astro-cid-km42ov5h><a href="/apps/finrup/" data-astro-cid-km42ov5h>About Finrup, with help and more guides</a></p><ul aria-label="Tags" data-astro-cid-km42ov5h><li data-astro-cid-km42ov5h><a href="/tag/finrup/" data-astro-cid-km42ov5h>Finrup</a></li><li data-astro-cid-km42ov5h><a href="/tag/personal-finance/" data-astro-cid-km42ov5h>personal finance</a></li><li data-astro-cid-km42ov5h><a href="/tag/expense-tracking/" data-astro-cid-km42ov5h>expense tracking</a></li><li data-astro-cid-km42ov5h><a href="/tag/budget-app/" data-astro-cid-km42ov5h>budget app</a></li></ul></div></div></section></article><section class="row strong" data-astro-cid-icvr3q5l><h2 data-astro-cid-icvr3q5l="true">More posts</h2><div class="side" data-astro-cid-icvr3q5l><a href="/category/tech/" data-astro-cid-km42ov5h>See all</a><a class="feed" href="/feed-tech.xml" data-astro-cid-km42ov5h>RSS feed</a></div><div class="detail" data-astro-cid-icvr3q5l><ul data-astro-cid-5t6mlxd4><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/finrup-advanced-automation/" lang="en" data-astro-cid-5t6mlxd4>Power user&#39;s guide to automation with Finrup</a><p class="soft" data-astro-cid-5t6mlxd4>Newer, 7 December 2025</p></li><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/budgeting-tips-2025/" lang="en" data-astro-cid-5t6mlxd4>20 practical budgeting tips for Finrup 3.0</a><p class="soft" data-astro-cid-5t6mlxd4>Older, 15 January 2025</p></li></ul></div></section></main><footer data-astro-cid-hkbrpulz><form action="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" method="post" target="_blank" data-astro-cid-hkbrpulz><h2 data-astro-cid-hkbrpulz>New posts by email</h2><label for="email" data-astro-cid-hkbrpulz>Your email</label><input id="email" type="email" name="email" required autocomplete="email" data-astro-cid-hkbrpulz><div class="choices" data-astro-cid-hkbrpulz><button type="submit" formaction="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" data-astro-cid-hkbrpulz>All posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/NVlWWXpGOFNhQm1NU2ZWVTIwc24zRzBxMHN5VVFOcFBzTkVuWUxDekJqei8vNnFETzNSdUNKc29VeW9xeTZWWTVFcHQvWmRwRURhNjM1b1RPQWd4a3lwdjYrTXVVaE50QXp6YzcxVlZLVG02VlJJdjhpOGxDTVhtQ3hJN1ovYWZ8SHVZUDFkUFJreXc0TzlRcThac0FrK21qcnRHaGloZWoxaE5rZlNta1ZHaz0=/8" data-astro-cid-hkbrpulz>Tech posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/K2NreWMwZC9SelN1ak5nVjdwOUh3OW5ZWGNZTm1EdS8wZVhrOFVjY1hwYTVHbnFZdnl2NDBHSFFhV1pmWW1uYnNaNGRKUnR6bGtTRjMvTW4yQzdDb1dubEdBUHd3OU56N1A2cmhRaHljUzJMYVdlT2ozSGVrY1VoakIyR2VRZnV8a3M3M29TN0sxYjljS2xEaVFmQkF2OVlQSEJrYUZhcjU2SWJVbnlzdE04cz0=/8" data-astro-cid-hkbrpulz>Literature</button></div><p class="soft" data-astro-cid-hkbrpulz>Sent by <a href="https://follow.it" data-astro-cid-hkbrpulz>follow.it</a>, which opens in a new tab.</p></form><ul aria-label="Contact" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="mailto:contact_me@amritghimire.com" data-astro-cid-hkbrpulz>Email</a></li><li data-astro-cid-hkbrpulz><a href="https://github.com/amritghimire" data-astro-cid-hkbrpulz>GitHub</a></li><li data-astro-cid-hkbrpulz><a href="https://www.linkedin.com/in/iamritghimire/" data-astro-cid-hkbrpulz>LinkedIn</a></li></ul><ul aria-label="App help" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/apps/finrup/#help" data-astro-cid-hkbrpulz>Finrup help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biznava/#help" data-astro-cid-hkbrpulz>BizNava help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biblioform/#help" data-astro-cid-hkbrpulz>Biblioform help</a></li></ul><ul aria-label="RSS feeds" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/feed.xml" data-astro-cid-hkbrpulz>All posts RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-tech.xml" data-astro-cid-hkbrpulz>Tech RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-literature.xml" data-astro-cid-hkbrpulz>Literature RSS</a></li></ul><ul aria-label="Policies" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/privacy.html" data-astro-cid-hkbrpulz>Site privacy</a></li><li data-astro-cid-hkbrpulz><a href="/finrup.html" data-astro-cid-hkbrpulz>Finrup privacy</a></li><li data-astro-cid-hkbrpulz><a href="/biznava.html" data-astro-cid-hkbrpulz>BizNava privacy</a></li><li data-astro-cid-hkbrpulz><a href="/terms.html" data-astro-cid-hkbrpulz>BizNava terms</a></li><li data-astro-cid-hkbrpulz><a href="/biblioform.html" data-astro-cid-hkbrpulz>Biblioform privacy</a></li></ul></footer></body></html>

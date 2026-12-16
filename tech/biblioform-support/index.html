@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-hkbrpulz><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Biblioform Support | Amrit Ghimire</title><meta name="description" content="Welcome to Biblioform! This guide will help you get the most out of your book collection management app. Learn how to organize your library, track reading progress, set goals, and use all the powerful"><meta name="theme-color" content="#d6e4ec"><link rel="canonical" href="https://amritghimire.com/tech/biblioform-support/"><meta property="og:title" content="Biblioform Support | Amrit Ghimire"><meta property="og:description" content="Welcome to Biblioform! This guide will help you get the most out of your book collection management app. Learn how to organize your library, track reading progress, set goals, and use all the powerful"><meta property="og:type" content="article"><meta property="og:url" content="https://amritghimire.com/tech/biblioform-support/"><meta property="og:image" content="https://amritghimire.com/img/amrit.webp"><meta property="og:site_name" content="Amrit Ghimire"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico"><link rel="preload" href="/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: All posts" href="/feed.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Tech" href="/feed-tech.xml"><link rel="alternate" type="application/rss+xml" title="Amrit Ghimire: Literature" href="/feed-literature.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amrit Ghimire","alternateName":"Amrit Ghimire, Ranjit","url":"https://amritghimire.com","image":"https://amritghimire.com/img/amrit.webp","jobTitle":"Software Engineer","sameAs":["https://github.com/amritghimire","https://www.linkedin.com/in/iamritghimire/","https://keybase.io/amritghimire"]}</script><style>.title[data-astro-cid-5t6mlxd4]{font-size:var(--size-entry)}li[data-astro-cid-5t6mlxd4]+li[data-astro-cid-5t6mlxd4]{margin-top:.875rem}p[data-astro-cid-5t6mlxd4]{font-size:var(--size-small)}
+.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0, 5fr) minmax(0, 7fr) var(--portrait);align-items:baseline;gap:.5rem clamp(1.5rem,3vw,3rem);padding-block:1.125rem 1.375rem;display:grid;position:relative}.detail[data-astro-cid-icvr3q5l]:has(:is(.cover,.screens)){align-self:start}.row[data-astro-cid-icvr3q5l]:before{border-top:1px solid var(--rule);content:"";position:absolute;inset:0 0 auto}.strong[data-astro-cid-icvr3q5l]:before{border-color:var(--ink)}h1[data-astro-cid-icvr3q5l],h2[data-astro-cid-icvr3q5l]{font-size:var(--size-title);letter-spacing:-.01em;overflow-wrap:break-word;text-wrap:balance;line-height:1.15}[data-astro-cid-icvr3q5l]:lang(ne){letter-spacing:0;line-height:1.4}.side[data-astro-cid-icvr3q5l]{font-size:var(--size-small);grid-area:1/3;font-style:italic}@media (width<=52rem){.row[data-astro-cid-icvr3q5l]{grid-template-columns:minmax(0,1fr)}.side[data-astro-cid-icvr3q5l]{grid-area:auto;margin-bottom:.5rem}}@media (prefers-reduced-motion:no-preference){.row[data-astro-cid-icvr3q5l]:before{transform-origin:0;animation:.9s cubic-bezier(.16,1,.3,1) backwards rule}.row[data-astro-cid-icvr3q5l]:nth-of-type(2):before{animation-delay:90ms}.row[data-astro-cid-icvr3q5l]:nth-of-type(3):before{animation-delay:.18s}.row[data-astro-cid-icvr3q5l]:nth-of-type(4):before{animation-delay:.27s}.row[data-astro-cid-icvr3q5l]:nth-of-type(n+5):before{animation-delay:.36s}@keyframes rule{0%{transform:scaleX(0)}}}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.BN7hftjh.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-normal.Dpl8O0n8.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.JSo3m7qk.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-normal.BgfF-LP5.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:normal;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-normal.BmuUH4rS.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-normal.Ca2un1sK.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.DJZH_-Os.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-devanagari-400-italic.D-pV9WPi.woff)format("woff");unicode-range:U+900-97F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.DQHYMJ_v.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-ext-400-italic.CF5WPSRu.woff)format("woff");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Tiro Devanagari Hindi;font-style:italic;font-display:swap;font-weight:400;src:url(/_astro/tiro-devanagari-hindi-latin-400-italic.22z0lqHR.woff2)format("woff2"),url(/_astro/tiro-devanagari-hindi-latin-400-italic.XcTTAwq1.woff)format("woff");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}:root{--sheet:#d6e4ec;--ink:#16294a;--ink-soft:#3b5578;--rule:#8fa9bf;--margin:clamp(1rem, 4.5vw, 4rem);--portrait:clamp(6.25rem, 10vw, 8.5rem);--size-small:1.0625rem;--size-body:1.25rem;--size-entry:clamp(1.375rem, 1.2rem + .5vw, 1.625rem);--size-letter:clamp(1.4375rem, 1.15rem + 1.1vw, 1.875rem);--size-title:clamp(1.875rem, 1.45rem + 1.7vw, 2.75rem);accent-color:var(--ink);caret-color:var(--ink);scrollbar-color:var(--rule) var(--sheet)}*,:before,:after{box-sizing:border-box}body{max-width:96rem;padding:0 var(--margin);color:var(--ink);font:400 var(--size-body) / 1.45 "Tiro Devanagari Hindi", serif;font-synthesis:none;margin:0 auto}html{background:var(--sheet);-webkit-text-size-adjust:100%}h1,h2,p,ul{font-size:inherit;margin:0;padding:0;font-weight:400}p{text-wrap:pretty}ul{list-style:none}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}::selection{background:var(--ink);color:var(--sheet)}:focus-visible{outline:2px solid var(--ink);outline-offset:4px}.soft{color:var(--ink-soft)}input{border:1px solid var(--ink);width:100%;color:inherit;font:inherit;background:0 0;border-radius:0;padding:.5rem .75rem}button{border:1px solid var(--ink);color:inherit;font:inherit;cursor:pointer;background:0 0;border-radius:0;padding:.5rem .75rem}button:hover,button:active{background:var(--ink);color:var(--sheet)}.links{flex-wrap:wrap;gap:.25rem 1.5rem;display:flex}p+.links{margin-top:.5rem}p+.lead{font-size:var(--size-entry);margin-top:1rem}.lines li+li,.lines+p{margin-top:.5rem}.prose{overflow-wrap:break-word;line-height:1.6}.prose>:first-child{margin-top:0}.prose :is(p,ul,ol,pre,table,blockquote){margin:0 0 1.25rem}.prose :is(h2,h3,h4){text-wrap:balance;margin:2.75rem 0 .75rem;font-size:clamp(1.625rem,1.5rem + .5vw,1.875rem);font-weight:400;line-height:1.3}.prose :is(h3,h4){font-size:var(--size-entry);margin-top:2rem}.prose h4{font-style:italic}.prose strong{font-style:italic;font-weight:400}.prose :is(ul,ol){padding-left:1.25em}.prose ul{list-style:outside}.prose li{margin-bottom:.375rem}.prose li::marker{color:var(--ink-soft)}.prose :is(li>p,li>ul,li>ol){margin-bottom:.375rem}.prose img{width:auto;max-width:100%;height:auto;max-height:34rem;margin-block:2rem;display:block}.prose table{border-collapse:collapse;font-size:var(--size-small);display:block;overflow-x:auto}.prose :is(th,td){border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;padding:.5rem 1.5rem .5rem 0;font-weight:400}.prose :is(th,td):last-child{padding-right:0}@media (width<=30rem){.prose :is(th,td):not(:last-child){padding-right:.75rem}}.prose th{border-color:var(--ink);font-style:italic}.prose :is(code,pre){font-family:ui-monospace,SF Mono,Menlo,Consolas,monospace;font-size:.85em}.prose pre{border:1px solid var(--rule);padding:1rem;overflow-x:auto}.prose pre code{font-size:inherit}.prose hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}.prose blockquote{color:var(--ink-soft);padding-left:1.5rem}.poem{text-wrap:wrap;font-size:clamp(1.1875rem,1rem + .9vw,1.625rem);line-height:1.9}.poem p{text-wrap:wrap;margin-bottom:1.5em}.poem:lang(ne) strong{font-style:normal}.line{text-indent:-2em;padding-left:2em;display:block}.byline{color:var(--ink-soft);font-size:var(--size-small)}.byline :is(strong,em){font-style:normal}.skip[data-astro-cid-hkbrpulz]{position:absolute;top:.5rem;transform:translateY(-200%)}.skip[data-astro-cid-hkbrpulz]:focus{transform:none}header[data-astro-cid-hkbrpulz]{font-size:var(--size-small);flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;padding-block:1.5rem;display:flex}nav[data-astro-cid-hkbrpulz]{gap:clamp(1rem,2.5vw,2rem);display:flex}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{outline-offset:0;padding-block:.625rem;text-decoration:none}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]:hover,nav[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz][aria-current]{text-decoration:underline 1px}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{vertical-align:-.2em;display:none}.search[data-astro-cid-hkbrpulz][aria-current] svg[data-astro-cid-hkbrpulz]{border-bottom:1px solid}footer[data-astro-cid-hkbrpulz]{border-top:1px solid var(--ink);font-size:var(--size-small);grid-template-columns:1.6fr repeat(4,auto);gap:2.5rem clamp(1.5rem,3.5vw,4rem);margin-top:clamp(4rem,9vw,7rem);padding-block:2rem 3.5rem;display:grid}form[data-astro-cid-hkbrpulz]{gap:.75rem;max-width:26rem;display:grid}h2[data-astro-cid-hkbrpulz]{font-size:var(--size-entry)}label[data-astro-cid-hkbrpulz]{margin-bottom:-.5rem}.choices[data-astro-cid-hkbrpulz]{flex-wrap:wrap;gap:.5rem;display:flex}footer[data-astro-cid-hkbrpulz] li[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.25rem;display:inline-block}@media (width<=30rem){header[data-astro-cid-hkbrpulz]{gap:0 .375rem;font-size:.9375rem}header[data-astro-cid-hkbrpulz] a[data-astro-cid-hkbrpulz]{padding-block:.75rem}nav[data-astro-cid-hkbrpulz]{gap:clamp(.4rem,8vw - 1.4rem,1rem)}.search[data-astro-cid-hkbrpulz]{margin:0 -.8125rem 0 -.4rem;padding-inline:.8125rem}.search[data-astro-cid-hkbrpulz] span[data-astro-cid-hkbrpulz]{display:none}.search[data-astro-cid-hkbrpulz] svg[data-astro-cid-hkbrpulz]{display:inline}}@media (width<=23rem){header[data-astro-cid-hkbrpulz]{font-size:.875rem}}@media (width<=60rem){footer[data-astro-cid-hkbrpulz]{grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr))}form[data-astro-cid-hkbrpulz]{grid-column:1/-1}}
+time[data-astro-cid-km42ov5h],time[data-astro-cid-km42ov5h]+a[data-astro-cid-km42ov5h],.feed[data-astro-cid-km42ov5h]{display:block}.cover[data-astro-cid-km42ov5h]{width:auto;max-width:100%;height:auto;max-height:32rem;margin-block:.5rem 2rem;display:block}.after[data-astro-cid-km42ov5h]{gap:.75rem;margin-top:3rem;display:grid}.after[data-astro-cid-km42ov5h] ul[data-astro-cid-km42ov5h]{font-size:var(--size-small);flex-wrap:wrap;gap:.25rem 1.25rem;display:flex}
+</style></head><body data-astro-cid-hkbrpulz><a class="skip" href="#main" data-astro-cid-hkbrpulz>Skip to content</a><header data-astro-cid-hkbrpulz><a href="/" data-astro-cid-hkbrpulz>Amrit Ghimire, Ranjit</a><nav aria-label="Main" data-astro-cid-hkbrpulz><a href="/apps/" data-astro-cid-hkbrpulz>Apps</a><a href="/posts/" aria-current="true" data-astro-cid-hkbrpulz>Writing</a><a href="/about/" data-astro-cid-hkbrpulz>About</a><a class="search" href="/search/" aria-label="Search" data-astro-cid-hkbrpulz><span data-astro-cid-hkbrpulz>Search</span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" data-astro-cid-hkbrpulz><circle cx="7.5" cy="7.5" r="5.5" data-astro-cid-hkbrpulz></circle><path d="m11.6 11.6 5 5" data-astro-cid-hkbrpulz></path></svg></a></nav></header><main id="main" data-astro-cid-hkbrpulz><article data-pagefind-body data-pagefind-meta="lang:en" data-astro-cid-km42ov5h><section class="row" data-astro-cid-icvr3q5l><h1 lang="en" data-astro-cid-icvr3q5l="true">Biblioform Support</h1><div class="side" data-astro-cid-icvr3q5l><time datetime="2026-01-23" data-pagefind-ignore data-astro-cid-km42ov5h>23 January 2026</time><a href="/category/tech/" data-pagefind-ignore data-astro-cid-km42ov5h>Tech</a></div><div class="detail" data-astro-cid-icvr3q5l><div class="prose" lang="en" data-astro-cid-km42ov5h><p><strong>Your Personal Book Library Manager</strong></p>
+<p>Welcome to Biblioform! This guide will help you get the most out of your book collection management app.</p>
+<hr>
+<h2 id="table-of-contents">Table of Contents</h2>
+<ol>
+<li><a href="#getting-started">Getting Started</a></li>
+<li><a href="#core-features">Core Features</a></li>
+<li><a href="#how-to-guides">How-To Guides</a></li>
+<li><a href="#tips--tricks">Tips &amp; Tricks</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#privacy--data">Privacy &amp; Data</a></li>
+<li><a href="#contact-support">Contact Support</a></li>
+</ol>
+<hr>
+<h2 id="getting-started">Getting Started</h2>
+<h3 id="first-launch">First Launch</h3>
+<ol>
+<li>
+<p><strong>Create Your First Profile</strong></p>
+<ul>
+<li>When you first open Biblioform, you’ll be prompted to create a profile</li>
+<li>Profiles let you manage multiple libraries (e.g., personal, family, office)</li>
+<li>You can create additional profiles anytime from the main screen</li>
+</ul>
+</li>
+<li>
+<p><strong>Add Your First Book</strong></p>
+<ul>
+<li>Tap the <strong>+</strong> button in the Library tab</li>
+<li>Choose from:
+<ul>
+<li><strong>Search</strong>: Enter title, author, or ISBN</li>
+<li><strong>Scan</strong>: Use your camera to scan a barcode</li>
+<li><strong>Bulk Scan</strong>: Scan multiple books quickly</li>
+<li><strong>Manual</strong>: Enter book details manually</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Explore the Tabs</strong></p>
+<ul>
+<li><strong>Library</strong>: View all your books</li>
+<li><strong>Categories</strong>: Browse by genre</li>
+<li><strong>Locations</strong>: Organize by physical location</li>
+<li><strong>Stats</strong>: Track your reading goals</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="core-features">Core Features</h2>
+<h3 id="-library-management">📚 Library Management</h3>
+<p><strong>View Your Collection</strong></p>
+<ul>
+<li>Browse all books in grid or list view</li>
+<li>Filter by reading status (Unread, Reading, Read, etc.)</li>
+<li>Search by title or author</li>
+<li>Sort by date added, title, or author</li>
+</ul>
+<p><strong>Book Details</strong></p>
+<ul>
+<li>Track reading progress page-by-page</li>
+<li>Set reading status and ownership</li>
+<li>Add personal notes and ratings</li>
+<li>View book metadata (ISBN, publisher, page count)</li>
+<li>Mark favorites</li>
+</ul>
+<h3 id="️-categories">🏷️ Categories</h3>
+<p><strong>25 Built-in Categories</strong></p>
+<ul>
+<li>Fiction, Non-Fiction, Mystery, Sci-Fi, Fantasy, Romance, Horror, Biography, History, Science, Self-Help, Business, Children’s, Young Adult, Poetry, Comics, Religion, Philosophy, Art, Cooking, Travel, Sports, Health, Technology, and Other</li>
+</ul>
+<p><strong>Smart Auto-Detection</strong></p>
+<ul>
+<li>Categories are automatically detected from book metadata</li>
+<li>You can manually override any category assignment</li>
+<li>Bulk assign categories to multiple books at once</li>
+</ul>
+<h3 id="-locations">📍 Locations</h3>
+<p><strong>Organize by Physical Location</strong></p>
+<ul>
+<li>Create unlimited nested locations (e.g., Home → Living Room → Bookshelf)</li>
+<li>Custom location types: Home, Office, Room, Shelf, Box, Drawer, Cabinet, Bag, Person, Library, Storage, Car, Locker, Desk, Nightstand, and more</li>
+<li>Customize colors and icons for each location</li>
+</ul>
+<p><strong>Visual Shelf Layouts</strong></p>
+<ul>
+<li>Enable grid layout for precise shelf positioning</li>
+<li>See exactly where each book sits (Row 1, Column 3, etc.)</li>
+<li>Visual representation of your shelf organization</li>
+<li>Assign books to specific grid cells in bulk</li>
+</ul>
+<p><strong>Track Lending</strong></p>
+<ul>
+<li>Assign books to “Person” locations</li>
+<li>Track who borrowed which book</li>
+<li>Set expected return dates</li>
+<li>See overdue books at a glance</li>
+</ul>
+<h3 id="-reading-tracking">📖 Reading Tracking</h3>
+<p><strong>Reading Status</strong></p>
+<ul>
+<li><strong>Unread</strong>: Books you haven’t started</li>
+<li><strong>Reading</strong>: Currently reading</li>
+<li><strong>Read</strong>: Finished reading</li>
+<li><strong>On Hold</strong>: Temporarily paused</li>
+<li><strong>Did Not Finish</strong>: Abandoned books</li>
+</ul>
+<p><strong>Progress Tracking</strong></p>
+<ul>
+<li>Track current page number</li>
+<li>See reading progress percentage</li>
+<li>Calculate days to finish based on reading pace</li>
+<li>Track average pages per day</li>
+</ul>
+<p><strong>Re-Reading</strong></p>
+<ul>
+<li>Record multiple reading sessions</li>
+<li>Track how many times you’ve read a book</li>
+<li>Add notes for each reading session</li>
+</ul>
+<h3 id="-reading-goals">🎯 Reading Goals</h3>
+<p><strong>Set Yearly Goals</strong></p>
+<ul>
+<li>Set a target number of books to read</li>
+<li>Set a target number of pages to read</li>
+<li>Track progress with visual indicators</li>
+<li>View reading statistics and pace</li>
+</ul>
+<p><strong>Statistics Dashboard</strong></p>
+<ul>
+<li>Total books in library</li>
+<li>Books by reading status</li>
+<li>Books by category</li>
+<li>Reading pace and trends</li>
+<li>Goal completion percentage</li>
+</ul>
+<h3 id="-adding-books">📷 Adding Books</h3>
+<p><strong>Barcode Scanning</strong></p>
+<ul>
+<li>Single scan: Scan one book at a time</li>
+<li>Bulk scan: Scan multiple books quickly in continuous mode</li>
+<li>Automatic metadata retrieval from OpenLibrary</li>
+<li>Cover art automatically downloaded</li>
+</ul>
+<p><strong>Search</strong></p>
+<ul>
+<li>Search by title, author, or ISBN</li>
+<li>Results from OpenLibrary database</li>
+<li>Tap to add book to your library</li>
+</ul>
+<p><strong>Manual Entry</strong></p>
+<ul>
+<li>Add books that don’t have barcodes</li>
+<li>Enter title, author, ISBN, publisher, year, and page count</li>
+<li>Perfect for rare or custom books</li>
+</ul>
+<h3 id="️-icloud-sync">☁️ iCloud Sync</h3>
+<p><strong>Automatic Sync</strong></p>
+<ul>
+<li>Your library syncs across all your Apple devices</li>
+<li>Changes appear automatically on iPhone, iPad, and Mac</li>
+<li>Data stored securely in your private iCloud account</li>
+<li>No account setup required</li>
+</ul>
+<p><strong>Privacy</strong></p>
+<ul>
+<li>All data is private to you</li>
+<li>Stored in your personal iCloud account</li>
+<li>We cannot access your data</li>
+<li>No analytics or tracking</li>
+</ul>
+<hr>
+<h2 id="how-to-guides">How-To Guides</h2>
+<h3 id="how-to-add-books">How to Add Books</h3>
+<p><strong>Method 1: Barcode Scanning</strong></p>
+<ol>
+<li>Tap the <strong>+</strong> button in Library tab</li>
+<li>Tap <strong>“Scan”</strong> or <strong>“Bulk”</strong></li>
+<li>Point camera at book’s barcode</li>
+<li>Book is automatically added with metadata</li>
+</ol>
+<p><strong>Method 2: Search</strong></p>
+<ol>
+<li>Tap the <strong>+</strong> button</li>
+<li>Enter book title, author, or ISBN</li>
+<li>Tap <strong>Search</strong></li>
+<li>Select book from results</li>
+<li>Tap to add</li>
+</ol>
+<p><strong>Method 3: Manual Entry</strong></p>
+<ol>
+<li>Tap the <strong>+</strong> button</li>
+<li>Tap <strong>“Manual”</strong></li>
+<li>Fill in book details</li>
+<li>Tap <strong>“Add”</strong></li>
+</ol>
+<h3 id="how-to-organize-by-location">How to Organize by Location</h3>
+<p><strong>Create a Location</strong></p>
+<ol>
+<li>Go to <strong>Locations</strong> tab</li>
+<li>Tap <strong>+</strong> button</li>
+<li>Enter location name</li>
+<li>Choose location type (Shelf, Room, etc.)</li>
+<li>Select color and icon</li>
+<li>Optionally set as sub-location of another location</li>
+</ol>
+<p><strong>Enable Grid Layout</strong></p>
+<ol>
+<li>Create or edit a location</li>
+<li>Toggle <strong>“Has Grid”</strong> on</li>
+<li>Set number of rows and columns</li>
+<li>Save location</li>
+</ol>
+<p><strong>Assign Books to Location</strong></p>
+<ol>
+<li>Open a book’s detail view</li>
+<li>Tap <strong>“Set Location”</strong> or <strong>“Change”</strong></li>
+<li>Select location from list</li>
+<li>If location has grid, select grid position</li>
+<li>Book is now assigned</li>
+</ol>
+<p><strong>Bulk Assign to Location</strong></p>
+<ol>
+<li>In Library view, tap selection icon (checkmark)</li>
+<li>Select multiple books</li>
+<li>Tap menu → <strong>“Assign to Location”</strong></li>
+<li>Choose location and optional grid position</li>
+<li>All selected books are assigned</li>
+</ol>
+<h3 id="how-to-use-categories">How to Use Categories</h3>
+<p><strong>Assign Category to Book</strong></p>
+<ol>
+<li>Open book detail view</li>
+<li>Tap <strong>“Set Category”</strong> or <strong>“Change”</strong></li>
+<li>Select category from list</li>
+<li>Category is assigned</li>
+</ol>
+<p><strong>Bulk Assign Categories</strong></p>
+<ol>
+<li>In Library or Categories view, enter selection mode</li>
+<li>Select multiple books</li>
+<li>Tap <strong>“Assign Category”</strong></li>
+<li>Choose category</li>
+<li>All selected books get the category</li>
+</ol>
+<p><strong>Browse by Category</strong></p>
+<ol>
+<li>Go to <strong>Categories</strong> tab</li>
+<li>See all books organized by genre</li>
+<li>Tap category to expand/collapse</li>
+<li>Tap book to view details</li>
+</ol>
+<h3 id="how-to-track-reading-progress">How to Track Reading Progress</h3>
+<p><strong>Update Reading Status</strong></p>
+<ol>
+<li>Open book detail view</li>
+<li>Tap reading status (Unread, Reading, Read, etc.)</li>
+<li>Status updates automatically</li>
+</ol>
+<p><strong>Track Page Progress</strong></p>
+<ol>
+<li>Open book detail view</li>
+<li>Set current page number</li>
+<li>Progress percentage updates automatically</li>
+<li>View estimated days to finish</li>
+</ol>
+<p><strong>Mark as Read</strong></p>
+<ol>
+<li>Set status to <strong>“Read”</strong></li>
+<li>Optionally set finish date</li>
+<li>Add rating (1-5 stars)</li>
+<li>Add notes about the book</li>
+</ol>
+<h3 id="how-to-set-reading-goals">How to Set Reading Goals</h3>
+<ol>
+<li>Go to <strong>Stats</strong> tab</li>
+<li>Tap <strong>“Set Goal”</strong> or edit existing goal</li>
+<li>Enter target number of books</li>
+<li>Enter target number of pages</li>
+<li>Goal appears on stats dashboard</li>
+<li>Progress updates automatically as you read</li>
+</ol>
+<h3 id="how-to-use-bulk-operations">How to Use Bulk Operations</h3>
+<p><strong>Bulk Category Assignment</strong></p>
+<ol>
+<li>Enter selection mode (checkmark icon)</li>
+<li>Select multiple books</li>
+<li>Tap <strong>“Assign Category”</strong></li>
+<li>Choose category</li>
+<li>All selected books are updated</li>
+</ol>
+<p><strong>Bulk Location Assignment</strong></p>
+<ol>
+<li>Select multiple books in Library view</li>
+<li>Tap menu → <strong>“Assign to Location”</strong></li>
+<li>Choose location</li>
+<li>Optionally select grid position</li>
+<li>All books are assigned</li>
+</ol>
+<p><strong>Bulk Scan Books</strong></p>
+<ol>
+<li>Tap <strong>+</strong> button → <strong>“Bulk”</strong></li>
+<li>Point camera at barcodes</li>
+<li>Books are added automatically</li>
+<li>Pause/resume scanning as needed</li>
+<li>View list of scanned books</li>
+</ol>
+<hr>
+<h2 id="tips--tricks">Tips &amp; Tricks</h2>
+<h3 id="organization-tips">Organization Tips</h3>
+<ol>
+<li>
+<p><strong>Use Nested Locations</strong></p>
+<ul>
+<li>Create hierarchy: Home → Office → Bookshelf → Top Shelf</li>
+<li>Makes it easy to find books in large collections</li>
+</ul>
+</li>
+<li>
+<p><strong>Enable Grid Layouts for Shelves</strong></p>
+<ul>
+<li>Perfect for precise organization</li>
+<li>See exactly where each book sits</li>
+<li>Great for large collections</li>
+</ul>
+</li>
+<li>
+<p><strong>Use Categories for Browsing</strong></p>
+<ul>
+<li>Let auto-detection work first</li>
+<li>Manually adjust categories as needed</li>
+<li>Browse by mood or interest</li>
+</ul>
+</li>
+<li>
+<p><strong>Track Lending with Person Locations</strong></p>
+<ul>
+<li>Create a location with type “Person”</li>
+<li>Assign borrowed books to that person</li>
+<li>Set expected return dates</li>
+<li>See all overdue books in one place</li>
+</ul>
+</li>
+</ol>
+<h3 id="reading-tips">Reading Tips</h3>
+<ol>
+<li>
+<p><strong>Set Realistic Goals</strong></p>
+<ul>
+<li>Start with achievable targets</li>
+<li>Adjust throughout the year</li>
+<li>Focus on consistency over quantity</li>
+</ul>
+</li>
+<li>
+<p><strong>Track Progress Regularly</strong></p>
+<ul>
+<li>Update current page as you read</li>
+<li>See your reading pace improve</li>
+<li>Stay motivated with progress bars</li>
+</ul>
+</li>
+<li>
+<p><strong>Use Notes</strong></p>
+<ul>
+<li>Add thoughts while reading</li>
+<li>Note favorite quotes</li>
+<li>Record insights and reflections</li>
+</ul>
+</li>
+<li>
+<p><strong>Rate Your Books</strong></p>
+<ul>
+<li>Help remember what you loved</li>
+<li>Identify patterns in your preferences</li>
+<li>Share recommendations with friends</li>
+</ul>
+</li>
+</ol>
+<h3 id="efficiency-tips">Efficiency Tips</h3>
+<ol>
+<li>
+<p><strong>Bulk Scan New Books</strong></p>
+<ul>
+<li>Use bulk scan mode when adding many books</li>
+<li>Much faster than individual scans</li>
+<li>Pause between scanning sessions</li>
+</ul>
+</li>
+<li>
+<p><strong>Use Search</strong></p>
+<ul>
+<li>Quick way to find specific books</li>
+<li>Filter by status or category</li>
+<li>Search across all metadata</li>
+</ul>
+</li>
+<li>
+<p><strong>Multi-Select Mode</strong></p>
+<ul>
+<li>Select multiple books at once</li>
+<li>Bulk assign categories or locations</li>
+<li>Save time on repetitive tasks</li>
+</ul>
+</li>
+<li>
+<p><strong>Sync Across Devices</strong></p>
+<ul>
+<li>Add books on iPhone</li>
+<li>Organize on iPad</li>
+<li>Review stats on Mac</li>
+<li>Everything stays in sync</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="books-not-syncing">Books Not Syncing</h3>
+<p><strong>Problem</strong>: Books added on one device don’t appear on another</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Check iCloud is enabled in Settings</li>
+<li>Ensure you’re signed into the same iCloud account on all devices</li>
+<li>Wait a few moments for sync to complete</li>
+<li>Force quit and reopen the app</li>
+<li>Check internet connection</li>
+</ol>
+<h3 id="barcode-not-scanning">Barcode Not Scanning</h3>
+<p><strong>Problem</strong>: Camera doesn’t recognize barcode</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Ensure good lighting</li>
+<li>Hold camera steady</li>
+<li>Move closer or farther from barcode</li>
+<li>Clean camera lens</li>
+<li>Try manual entry if barcode is damaged</li>
+</ol>
+<h3 id="book-not-found-in-search">Book Not Found in Search</h3>
+<p><strong>Problem</strong>: Book doesn’t appear in search results</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Try searching by ISBN instead</li>
+<li>Search by author name</li>
+<li>Use manual entry</li>
+<li>Check spelling of title/author</li>
+<li>Book may not be in OpenLibrary database</li>
+</ol>
+<h3 id="location-grid-not-showing">Location Grid Not Showing</h3>
+<p><strong>Problem</strong>: Grid layout doesn’t appear for location</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Ensure “Has Grid” is enabled for location</li>
+<li>Set number of rows and columns</li>
+<li>Save location settings</li>
+<li>Refresh location detail view</li>
+</ol>
+<h3 id="app-crashes">App Crashes</h3>
+<p><strong>Problem</strong>: App closes unexpectedly</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Force quit and reopen app</li>
+<li>Restart your device</li>
+<li>Update to latest app version</li>
+<li>Check available storage space</li>
+<li>Contact support if issue persists</li>
+</ol>
+<h3 id="data-not-appearing">Data Not Appearing</h3>
+<p><strong>Problem</strong>: Books or locations disappear</p>
+<p><strong>Solutions</strong>:</p>
+<ol>
+<li>Check iCloud sync status</li>
+<li>Ensure you’re viewing correct profile</li>
+<li>Check filters aren’t hiding items</li>
+<li>Verify data in iCloud settings</li>
+<li>Contact support for data recovery</li>
+</ol>
+<hr>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="general-questions">General Questions</h3>
+<p><strong>Q: Is Biblioform free?</strong>
+A: Yes, Biblioform is free to download and use with no in-app purchases.</p>
+<p><strong>Q: Do I need an account?</strong>
+A: No account required! The app uses your Apple ID for iCloud sync, but no separate account is needed.</p>
+<p><strong>Q: What devices does it work on?</strong>
+A: Biblioform works on iPhone, iPad, and Mac with iCloud sync across all devices.</p>
+<p><strong>Q: Can I use it offline?</strong>
+A: Yes! You can use all features offline. iCloud sync happens when you’re connected to the internet.</p>
+<p><strong>Q: How many books can I add?</strong>
+A: There’s no limit! Biblioform can handle collections of any size.</p>
+<h3 id="data--privacy">Data &amp; Privacy</h3>
+<p><strong>Q: Where is my data stored?</strong>
+A: Your data is stored locally on your device and in your private iCloud account. We cannot access your data.</p>
+<p><strong>Q: Is my data private?</strong>
+A: Yes! All your data is private to you. We don’t collect analytics, track usage, or share data with anyone.</p>
+<p><strong>Q: Can I export my data?</strong>
+A: Your data is stored in iCloud, which you can access through iCloud settings. We’re working on additional export options.</p>
+<p><strong>Q: What happens if I delete the app?</strong>
+A: Your data remains in iCloud. Reinstalling the app will restore your library if iCloud sync is enabled.</p>
+<h3 id="features">Features</h3>
+<p><strong>Q: Can I track e-books and audiobooks?</strong>
+A: Yes! You can set the format (Physical, E-book, Audiobook, PDF) for each book.</p>
+<p><strong>Q: How do I track books I’ve lent to friends?</strong>
+A: Create a location with type “Person” and assign the book to that location. Set an expected return date.</p>
+<p><strong>Q: Can I have multiple libraries?</strong>
+A: Yes! Create multiple profiles for different libraries (personal, family, office, etc.).</p>
+<p><strong>Q: Does it work with Goodreads or other services?</strong>
+A: Currently, Biblioform is standalone. We’re considering integration options for future updates.</p>
+<p><strong>Q: Can I share my library with others?</strong>
+A: Not currently, but you can show your library on your device. Sharing features may be added in future updates.</p>
+<h3 id="technical">Technical</h3>
+<p><strong>Q: Why does the app need camera access?</strong>
+A: Camera access is only used for barcode scanning to add books quickly. No photos are stored.</p>
+<p><strong>Q: Does it use internet?</strong>
+A: Internet is used for:</p>
+<ul>
+<li>Searching book metadata from OpenLibrary</li>
+<li>Downloading cover art</li>
+<li>iCloud sync</li>
+</ul>
+<p>All other features work offline.</p>
+<p><strong>Q: Will it work on older devices?</strong>
+A: Biblioform requires iOS 17+ / macOS 14+ or later. Check your device compatibility.</p>
+<p><strong>Q: How do I update the app?</strong>
+A: Updates come through the App Store. Enable automatic updates or update manually.</p>
+<hr>
+<h2 id="privacy--data">Privacy &amp; Data</h2>
+<h3 id="your-privacy-matters">Your Privacy Matters</h3>
+<p>Biblioform is designed with privacy in mind:</p>
+<ul>
+<li><strong>No Tracking</strong>: We don’t track your usage or behavior</li>
+<li><strong>No Analytics</strong>: We don’t collect analytics data</li>
+<li><strong>No Ads</strong>: The app is ad-free</li>
+<li><strong>Local First</strong>: Your data lives on your device first</li>
+<li><strong>iCloud Sync</strong>: Optional sync uses your private iCloud account</li>
+<li><strong>No Third-Party Sharing</strong>: We never share your data</li>
+</ul>
+<h3 id="data-storage">Data Storage</h3>
+<ul>
+<li><strong>Local Storage</strong>: All data stored securely on your device</li>
+<li><strong>iCloud Sync</strong>: Optional sync to your private iCloud account</li>
+<li><strong>OpenLibrary</strong>: Public API used only for book metadata (no personal data sent)</li>
+</ul>
+<h3 id="your-rights">Your Rights</h3>
+<p>You have full control:</p>
+<ul>
+<li>Delete any book or location</li>
+<li>Delete entire profiles</li>
+<li>Disable iCloud sync</li>
+<li>Uninstall the app (data remains in iCloud if enabled)</li>
+</ul>
+<p>For full details, see our <a href="https://amritghimire.com/biblioform.html">Privacy Policy</a>.</p>
+<hr>
+<h2 id="contact-support">Contact Support</h2>
+<h3 id="need-help">Need Help?</h3>
+<p>We’re here to help! Contact us through:</p>
+<p><strong>Email</strong>: <a href="mailto:Biblioform@amritghimire.com">Biblioform@amritghimire.com</a></p>
+<p><strong>Response Time</strong>: We aim to respond within 48 hours</p>
+<h3 id="before-contacting-support">Before Contacting Support</h3>
+<p>Please include:</p>
+<ol>
+<li>Your device model and iOS/macOS version</li>
+<li>App version (found in Settings)</li>
+<li>Description of the issue</li>
+<li>Steps to reproduce (if applicable)</li>
+<li>Screenshots (if helpful)</li>
+</ol>
+<h3 id="feature-requests">Feature Requests</h3>
+<p>Have an idea for Biblioform? We’d love to hear it!</p>
+<ul>
+<li>Email us with “Feature Request” in the subject</li>
+<li>Describe the feature and how it would help you</li>
+<li>We consider all suggestions for future updates</li>
+</ul>
+<h3 id="bug-reports">Bug Reports</h3>
+<p>Found a bug? Help us fix it:</p>
+<ol>
+<li>Describe what happened</li>
+<li>What you expected to happen</li>
+<li>Steps to reproduce</li>
+<li>Device and app version</li>
+<li>Any error messages</li>
+</ol>
+<hr>
+<h2 id="app-information">App Information</h2>
+<p><strong>Version</strong>: 1.0.0<br>
+<strong>Developer</strong>: Amrit Ghimire<br>
+<strong>Copyright</strong>: © 2026 Amrit Ghimire<br>
+<strong>Category</strong>: Books / Lifestyle<br>
+<strong>Age Rating</strong>: 4+<br>
+<strong>Platforms</strong>: iPhone, iPad, Mac</p>
+<hr>
+<h2 id="additional-resources">Additional Resources</h2>
+<ul>
+<li><a href="https://amritghimire.com/biblioform.html">Privacy Policy</a></li>
+</ul>
+<hr>
+<p><strong>Thank you for using Biblioform!</strong></p>
+<p>We hope this guide helps you get the most out of your book collection. Happy reading! 📚</p>
+<hr>
+<p><em>Last updated: January 2026</em></p>
+</div><div class="after" data-pagefind-ignore data-astro-cid-km42ov5h><p data-astro-cid-km42ov5h><a href="/apps/biblioform/" data-astro-cid-km42ov5h>About Biblioform, with help and more guides</a></p><ul aria-label="Tags" data-astro-cid-km42ov5h><li data-astro-cid-km42ov5h><a href="/tag/biblioform/" data-astro-cid-km42ov5h>Biblioform</a></li><li data-astro-cid-km42ov5h><a href="/tag/book-management/" data-astro-cid-km42ov5h>book management</a></li><li data-astro-cid-km42ov5h><a href="/tag/reading-tracker/" data-astro-cid-km42ov5h>reading tracker</a></li><li data-astro-cid-km42ov5h><a href="/tag/library-app/" data-astro-cid-km42ov5h>library app</a></li></ul></div></div></section></article><section class="row strong" data-astro-cid-icvr3q5l><h2 data-astro-cid-icvr3q5l="true">More posts</h2><div class="side" data-astro-cid-icvr3q5l><a href="/category/tech/" data-astro-cid-km42ov5h>See all</a><a class="feed" href="/feed-tech.xml" data-astro-cid-km42ov5h>RSS feed</a></div><div class="detail" data-astro-cid-icvr3q5l><ul data-astro-cid-5t6mlxd4><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/biznava-support/" lang="en" data-astro-cid-5t6mlxd4>BizNava Support</a><p class="soft" data-astro-cid-5t6mlxd4>Newer, 26 January 2026</p></li><li data-astro-cid-5t6mlxd4><a class="title" href="/tech/budgeting-feature-finrup/" lang="en" data-astro-cid-5t6mlxd4>Monthly and yearly budgets in Finrup 3.0</a><p class="soft" data-astro-cid-5t6mlxd4>Older, 22 December 2025</p></li></ul></div></section></main><footer data-astro-cid-hkbrpulz><form action="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" method="post" target="_blank" data-astro-cid-hkbrpulz><h2 data-astro-cid-hkbrpulz>New posts by email</h2><label for="email" data-astro-cid-hkbrpulz>Your email</label><input id="email" type="email" name="email" required autocomplete="email" data-astro-cid-hkbrpulz><div class="choices" data-astro-cid-hkbrpulz><button type="submit" formaction="https://api.follow.it/subscription-form/eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8" data-astro-cid-hkbrpulz>All posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/NVlWWXpGOFNhQm1NU2ZWVTIwc24zRzBxMHN5VVFOcFBzTkVuWUxDekJqei8vNnFETzNSdUNKc29VeW9xeTZWWTVFcHQvWmRwRURhNjM1b1RPQWd4a3lwdjYrTXVVaE50QXp6YzcxVlZLVG02VlJJdjhpOGxDTVhtQ3hJN1ovYWZ8SHVZUDFkUFJreXc0TzlRcThac0FrK21qcnRHaGloZWoxaE5rZlNta1ZHaz0=/8" data-astro-cid-hkbrpulz>Tech posts</button><button type="submit" formaction="https://api.follow.it/subscription-form/K2NreWMwZC9SelN1ak5nVjdwOUh3OW5ZWGNZTm1EdS8wZVhrOFVjY1hwYTVHbnFZdnl2NDBHSFFhV1pmWW1uYnNaNGRKUnR6bGtTRjMvTW4yQzdDb1dubEdBUHd3OU56N1A2cmhRaHljUzJMYVdlT2ozSGVrY1VoakIyR2VRZnV8a3M3M29TN0sxYjljS2xEaVFmQkF2OVlQSEJrYUZhcjU2SWJVbnlzdE04cz0=/8" data-astro-cid-hkbrpulz>Literature</button></div><p class="soft" data-astro-cid-hkbrpulz>Sent by <a href="https://follow.it" data-astro-cid-hkbrpulz>follow.it</a>, which opens in a new tab.</p></form><ul aria-label="Contact" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="mailto:contact_me@amritghimire.com" data-astro-cid-hkbrpulz>Email</a></li><li data-astro-cid-hkbrpulz><a href="https://github.com/amritghimire" data-astro-cid-hkbrpulz>GitHub</a></li><li data-astro-cid-hkbrpulz><a href="https://www.linkedin.com/in/iamritghimire/" data-astro-cid-hkbrpulz>LinkedIn</a></li></ul><ul aria-label="App help" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/apps/finrup/#help" data-astro-cid-hkbrpulz>Finrup help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biznava/#help" data-astro-cid-hkbrpulz>BizNava help</a></li><li data-astro-cid-hkbrpulz><a href="/apps/biblioform/#help" data-astro-cid-hkbrpulz>Biblioform help</a></li></ul><ul aria-label="RSS feeds" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/feed.xml" data-astro-cid-hkbrpulz>All posts RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-tech.xml" data-astro-cid-hkbrpulz>Tech RSS</a></li><li data-astro-cid-hkbrpulz><a href="/feed-literature.xml" data-astro-cid-hkbrpulz>Literature RSS</a></li></ul><ul aria-label="Policies" data-astro-cid-hkbrpulz><li data-astro-cid-hkbrpulz><a href="/privacy.html" data-astro-cid-hkbrpulz>Site privacy</a></li><li data-astro-cid-hkbrpulz><a href="/finrup.html" data-astro-cid-hkbrpulz>Finrup privacy</a></li><li data-astro-cid-hkbrpulz><a href="/biznava.html" data-astro-cid-hkbrpulz>BizNava privacy</a></li><li data-astro-cid-hkbrpulz><a href="/terms.html" data-astro-cid-hkbrpulz>BizNava terms</a></li><li data-astro-cid-hkbrpulz><a href="/biblioform.html" data-astro-cid-hkbrpulz>Biblioform privacy</a></li></ul></footer></body></html>

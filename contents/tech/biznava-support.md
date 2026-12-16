@@ -25,30 +25,33 @@ A: After opening the app, create your business profile with your business name a
 A: No account is required! BizNava uses iCloud to sync your data across your devices. Just make sure you're signed in to iCloud on your iPhone.
 
 **Q: Is my data backed up?**  
-A: Yes! BizNava uses iCloud to automatically sync and backup your data. As long as you're signed in to iCloud, your bookings, clients, and services are safely stored in the cloud.
+A: BizNava syncs your data through iCloud when you're signed in, but sync is not a separate backup. To keep your own copy, tap your business name, open Settings → Backup & Restore, and export a backup.
 
 ### Features
 
 **Q: How do I sync bookings with my calendar?**  
-A: Go to the More tab → Calendar Settings, and enable "Sync Bookings to Calendar". BizNava will create calendar events for all your confirmed bookings. You can choose which calendar to use.
+A: Calendar sync needs BizNava Pro. Tap your business name to reach the business tools, open the calendar settings, and turn on "Sync visits to Calendar". New and updated bookings are then added to your device's default calendar.
 
 **Q: What's the difference between the free and Pro versions?**  
 A: The free version includes:
-- Up to 50 bookings
+- One business and one team member
 - Up to 10 clients
-- Up to 5 services
-- Basic features
+- Up to 50 bookings and sales
+- Up to 5 services and 10 products
+- Up to 2 packages and 3 discounts
+- Inquiries, invoices, tips and backup
+
+Each service in a grouped visit counts as a booking.
 
 BizNava Pro unlocks:
-- Unlimited bookings, clients, and services
+- All of the above without those limits
 - Calendar sync
-- Service packages
-- Discounts
-- Inquiry tracking
+- Commission reports
+- Service supply tracking
 - Family Sharing (up to 5 family members)
 
 **Q: How do I upgrade to Pro?**  
-A: Go to the More tab and tap "Upgrade to Pro". You can subscribe to BizNava Pro Annual, which includes Family Sharing.
+A: Tap your business name, open Settings, and tap "View Pro plans". You can subscribe to BizNava Pro Annual, which includes Family Sharing.
 
 **Q: Can I share my Pro subscription with family?**  
 A: Yes! BizNava Pro supports Family Sharing, allowing up to 5 family members to use the Pro features with a single subscription.
@@ -56,13 +59,13 @@ A: Yes! BizNava Pro supports Family Sharing, allowing up to 5 family members to 
 ### Bookings & Clients
 
 **Q: How do I create a multi-service booking?**  
-A: When creating a booking, tap "Add Service" to add multiple services to a single appointment. This is perfect for bundled services or appointments with multiple treatments.
+A: When creating a booking, tap "Add service" to add multiple services to a single appointment. This is perfect for bundled services or appointments with multiple treatments.
 
 **Q: Can I track payments for bookings?**  
 A: Yes! In the booking details, you can add payments with different payment methods (cash, card, etc.) and track the remaining balance.
 
 **Q: How do I convert an inquiry to a booking?**  
-A: Open an inquiry and tap "Convert to Booking". The inquiry details will be transferred to a new booking that you can schedule.
+A: Open the inquiry from Clients and tap "Review and book". Its details are carried into a new booking for you to review and schedule.
 
 ### Services & Packages
 
@@ -70,7 +73,7 @@ A: Open an inquiry and tap "Convert to Booking". The inquiry details will be tra
 A: A service is a single offering (e.g., "Haircut", "Consultation"). A package bundles multiple services together at a discounted price (e.g., "Haircut + Styling + Treatment").
 
 **Q: How do I apply discounts?**  
-A: When creating or editing a booking, tap "Add Discount" and choose between percentage or fixed amount discounts.
+A: When creating or editing a booking, open "Discount & notes". You can apply a saved discount, either a percentage or a fixed amount, or type an amount for that visit.
 
 ### Troubleshooting
 
@@ -105,7 +108,7 @@ A: Make sure you're signed in to the same Apple ID that purchased the subscripti
 
 ### Calendar Sync
 
-- **Choose the right calendar**: Select a calendar that you actively use
+- **Choose the right calendar**: Events go to the default calendar set in your device settings, so pick one that you actively use
 - **Review synced events**: Check your calendar app to verify events are created correctly
 - **Keep sync enabled**: Leave calendar sync on for automatic event creation
 
@@ -113,13 +116,13 @@ A: Make sure you're signed in to the same Apple ID that purchased the subscripti
 
 ## Privacy & Data
 
-BizNava respects your privacy. All data is stored locally on your device and synced via iCloud. We don't collect, share, or sell your data. For more details, see our [Privacy Policy](PrivacyPolicy.md).
+BizNava respects your privacy. All data is stored locally on your device and synced via iCloud. We don't collect, share, or sell your data. For more details, see our [Privacy Policy](/biznava.html).
 
 ---
 
 ## Feature Requests & Feedback
 
-We love hearing from you! If you have ideas for new features or improvements, please email us at [email protected]. Your feedback helps us make BizNava better for everyone.
+We love hearing from you! If you have ideas for new features or improvements, please email us at biznava@amritghimire.com. Your feedback helps us make BizNava better for everyone.
 
 ---
 
@@ -129,4 +132,4 @@ Enjoying BizNava? Please consider leaving a review on the App Store. Your feedba
 
 ---
 
-**Last Updated**: January 2025
+**Last Updated**: December 2026

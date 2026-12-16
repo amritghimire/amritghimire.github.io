@@ -1,0 +1,59 @@
+---
+import personal from '../../contents/personal.json';
+import Entries from '../components/Entries.astro';
+import Row from '../components/Row.astro';
+import Base from '../layouts/Base.astro';
+import { jobs, openSource } from '../work';
+
+const { education, certifications, website } = personal;
+---
+
+<Base
+  title="About | Amrit Ghimire"
+  description="Amrit Ghimire’s work as a software engineer: jobs, open source projects, education and how to get in touch."
+  section="/about/"
+>
+  <article data-pagefind-body data-pagefind-meta="lang:en">
+    <Row title="About" main>
+      <p>
+        I’m a software engineer from Nepal, and most of my work is on the backend. I also make <a href="/apps/">apps of my own</a>, and write
+        poems in <a href="/category/literature/">Nepali</a> and <a href="/category/english_literature/">English</a> as Ranjit.
+      </p>
+      <p class="links lead">
+        <a href={website.email}>Write to me</a>
+        <a href={website.linkedin}>LinkedIn</a>
+        <a href={website.github}>GitHub</a>
+      </p>
+    </Row>
+
+    {
+      jobs.map(({ company, role, details, dates }) => (
+        <Row title={company}>
+          <Fragment slot="side">{dates}</Fragment>
+          <p>{role}</p>
+          <p class="soft">{details}</p>
+        </Row>
+      ))
+    }
+
+    <Row title="Open source" strong>
+      <Entries items={openSource} />
+    </Row>
+
+    <Row title="Education">
+      <Entries
+        items={[
+          ...education.toReversed().map(({ title, subject, institute, start, end }) => ({
+            title: ['MBA', 'LLB'].includes(subject) ? title : `${title}, ${subject}`,
+            note: `${institute}, ${start} to ${end}`,
+          })),
+          ...certifications.map(({ title, issuer, link, issued_at }) => ({
+            title: title.trim(),
+            url: link,
+            note: `Certificate, ${issuer}, ${issued_at.replace('Jan ', 'January ')}`,
+          })),
+        ]}
+      />
+    </Row>
+  </article>
+</Base>

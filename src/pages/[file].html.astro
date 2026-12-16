@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Row from '../components/Row.astro';
+import Base from '../layouts/Base.astro';
+import { legacyPages } from '../legacy';
+
+export const getStaticPaths = (() =>
+  legacyPages.map((page) => ({ params: { file: page.file }, props: { page } }))) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const sources = import.meta.glob<string>('../../contents/pages/*.html', { query: '?raw', import: 'default', eager: true });
+const html = sources[`../../contents/pages/${page.file}.html`];
+---
+
+<Base title={`${page.title} | Amrit Ghimire`} description={page.description} section={page.app && '/apps/'}>
+  <Row title={page.title} main>
+    {page.app && <a slot="side" href={page.app.url}>About {page.app.name}</a>}
+    <div class="prose" set:html={html} />
+  </Row>
+</Base>

@@ -1,0 +1,30 @@
+---
+interface Props {
+  items: { title: string; url?: string; lang?: string; note: string }[];
+}
+---
+
+<ul>
+  {
+    Astro.props.items.map(({ title, url, lang, note }) => (
+      <li>
+        {url ? <a class="title" href={url} lang={lang}>{title}</a> : <span class="title">{title}</span>}
+        <p class="soft">{note}</p>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .title {
+    font-size: var(--size-entry);
+  }
+
+  li + li {
+    margin-top: 0.875rem;
+  }
+
+  p {
+    font-size: var(--size-small);
+  }
+</style>

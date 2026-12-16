@@ -1,0 +1,116 @@
+---
+import type { GetStaticPaths, MarkdownInstance } from 'astro';
+import { imageMetadata } from 'astro/assets/utils';
+import { readFile } from 'node:fs/promises';
+import { apps } from '../../apps';
+import Entries from '../../components/Entries.astro';
+import Row from '../../components/Row.astro';
+import Base from '../../layouts/Base.astro';
+import { categories, posts, tagName, toEntry } from '../../posts';
+
+export const getStaticPaths = (() =>
+  posts.map((post) => ({
+    params: { category: post.category, slug: post.slug },
+    props: { post },
+  }))) satisfies GetStaticPaths;
+
+const { post } = Astro.props;
+const files = import.meta.glob<MarkdownInstance<Record<string, never>>>('../../../contents/**/*.md');
+const markdown = await files[`../../../contents/${post.file}`]();
+const category = categories.find(({ id }) => id === post.category);
+
+async function image(src: string, alt: string) {
+  const size = src.startsWith('/') ? await imageMetadata(await readFile(`public${src}`), src) : undefined;
+  return { src, alt, width: size?.width, height: size?.height };
+}
+
+let html = (await markdown.compiledContent()).replace(/<h1[\s\S]*?<\/h1>/, '').replace(/<p>(\s|&nbsp;|&#160;)+/g, '<p>').replace(/<p><\/p>/g, '').replace(/[ \t]+(?=[।॥])/g, '\u00a0');
+for (const [tag, src] of [...html.matchAll(/<img [^>]*?src="([^"]+)"[^>]*>/g)]) {
+  const { width, height } = await image(src, '');
+  html = html.replace(tag, tag.replace('<img ', `<img loading="lazy" ${width ? `width="${width}" height="${height}" ` : ''}`));
+}
+html = html
+  .trimStart()
+  .replace(/^<p>(.*?)<\/p>\s*/, (opening, text) => (text.replace(/<[^>]+>/g, '').trim() === post.title.trim() ? '' : opening))
+  .replace(/^<p>(?=(<[^>]+>|\s)*[-–])/, '<p class="byline">');
+// Each authored line is its own block, so a wrapped line can be indented and not look like a new one.
+if (post.isVerse) {
+  html = html
+    .replaceAll(' ', '')
+    .replace(/<(strong|em)>([\s\S]*?)<\/\1>/g, (emphasis, tag) => emphasis.replace(/<br\s*\/?>/g, `</${tag}><br><${tag}>`))
+    .replace(/<p>([\s\S]*?)<\/p>/g, (_, stanza) => {
+      const lines = stanza.split(/<br\s*\/?>/).map((line: string) => line.trim()).filter(Boolean);
+      return `<p>${lines.map((line: string) => `<span class="line">${line}</span>`).join('\n')}</p>`;
+    });
+}
+const cover = post.image && !html.includes(post.image) ? await image(post.image, post.title) : undefined;
+
+const siblings = posts.filter((other) => other.category === post.category);
+const index = siblings.indexOf(post);
+const more = [
+  { post: siblings[index - 1], label: 'Newer' },
+  { post: siblings[index + 1], label: 'Older' },
+].flatMap(({ post, label }) => (post ? [{ ...toEntry(post), note: `${label}, ${post.date}` }] : []));
+const related = apps.filter(({ tag }) => post.tags.includes(tag));
+---
+
+<Base title={`${post.title} | Amrit Ghimire`} description={post.description.slice(0, 200)} image={post.image} section="/posts/" article>
+  <article data-pagefind-body data-pagefind-meta={`lang:${post.lang}`}>
+    <Row title={post.title} lang={post.lang} main>
+      <Fragment slot="side">
+        <time datetime={post.created.slice(0, 10)} data-pagefind-ignore>{post.date}</time>
+        <a href={`/category/${post.category}/`} data-pagefind-ignore>{category?.tab}</a>
+      </Fragment>
+      {cover && <img class="cover" {...cover} />}
+      <div class:list={['prose', { poem: post.isVerse }]} lang={post.lang} set:html={html} />
+      {
+        post.tags.length > 0 && (
+          <div class="after" data-pagefind-ignore>
+            {related.map(({ name, url }) => <p><a href={url}>About {name}, with help and more guides</a></p>)}
+            <ul aria-label="Tags">
+              {post.tags.map((tag) => <li><a href={`/tag/${tag}/`}>{tagName(tag)}</a></li>)}
+            </ul>
+          </div>
+        )
+      }
+    </Row>
+  </article>
+
+  <Row title={category?.more ?? 'More'} strong>
+    <Fragment slot="side">
+      <a href={`/category/${post.category}/`}>See all</a>
+      <a class="feed" href={category?.feed}>RSS feed</a>
+    </Fragment>
+    <Entries items={more} />
+  </Row>
+</Base>
+
+<style>
+  time,
+  time + a,
+  .feed {
+    display: block;
+  }
+
+  .cover {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 32rem;
+    margin-block: 0.5rem 2rem;
+  }
+
+  .after {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 3rem;
+  }
+
+  .after ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    font-size: var(--size-small);
+  }
+</style>

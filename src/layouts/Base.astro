@@ -1,0 +1,253 @@
+---
+import '../styles/global.css';
+import latinFont from '@fontsource/tiro-devanagari-hindi/files/tiro-devanagari-hindi-latin-400-normal.woff2?url';
+import personal from '../../contents/personal.json';
+import { apps } from '../apps';
+import { legacyPages } from '../legacy';
+
+interface Props {
+  title: string;
+  description: string;
+  section?: string;
+  image?: string | null;
+  article?: boolean;
+}
+
+const { title, description, section, article } = Astro.props;
+const pathname = Astro.url.pathname.replace(/\.html\/$/, '.html');
+const canonical = new URL(pathname, Astro.site).href;
+const portrait = new URL('/img/amrit.webp', Astro.site).href;
+const image = new URL(Astro.props.image ?? portrait, Astro.site).href;
+
+const sections = [
+  { name: 'Apps', url: '/apps/' },
+  { name: 'Writing', url: '/posts/' },
+  { name: 'About', url: '/about/' },
+];
+
+const follow = 'https://api.follow.it/subscription-form/';
+const feeds = [
+  {
+    name: 'All posts',
+    button: 'All posts',
+    rss: '/feed.xml',
+    email: `${follow}eXpGc3hVd09uUXdVL1pLVmkrbmJGYWhQNDRVbUpkNmtDVEJUeGlBT1JoMVZoenFQYWVFeVQvUHowY3UrY2EwSjZlZjBwSG1Bc2w2YjUreW9LZjRPNGZwa1Z5UnN4M1VISzllYnlLSjRBWmo1b01rRTNJTDdxOW1HM0FPYlZFK1p8eVlrYUJDemJHNDQ2Ym5QZmMxcGx5VlNnNVZLeUJLMGluemNmWWZkdXcvdz0=/8`,
+  },
+  {
+    name: 'Tech',
+    button: 'Tech posts',
+    rss: '/feed-tech.xml',
+    email: `${follow}NVlWWXpGOFNhQm1NU2ZWVTIwc24zRzBxMHN5VVFOcFBzTkVuWUxDekJqei8vNnFETzNSdUNKc29VeW9xeTZWWTVFcHQvWmRwRURhNjM1b1RPQWd4a3lwdjYrTXVVaE50QXp6YzcxVlZLVG02VlJJdjhpOGxDTVhtQ3hJN1ovYWZ8SHVZUDFkUFJreXc0TzlRcThac0FrK21qcnRHaGloZWoxaE5rZlNta1ZHaz0=/8`,
+  },
+  {
+    name: 'Literature',
+    button: 'Literature',
+    rss: '/feed-literature.xml',
+    email: `${follow}K2NreWMwZC9SelN1ak5nVjdwOUh3OW5ZWGNZTm1EdS8wZVhrOFVjY1hwYTVHbnFZdnl2NDBHSFFhV1pmWW1uYnNaNGRKUnR6bGtTRjMvTW4yQzdDb1dubEdBUHd3OU56N1A2cmhRaHljUzJMYVdlT2ozSGVrY1VoakIyR2VRZnV8a3M3M29TN0sxYjljS2xEaVFmQkF2OVlQSEJrYUZhcjU2SWJVbnlzdE04cz0=/8`,
+  },
+];
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Amrit Ghimire',
+  alternateName: 'Amrit Ghimire, Ranjit',
+  url: 'https://amritghimire.com',
+  image: portrait,
+  jobTitle: 'Software Engineer',
+  sameAs: [personal.website.github, personal.website.linkedin, 'https://keybase.io/amritghimire'],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#d6e4ec" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:site_name" content="Amrit Ghimire" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin />
+    {feeds.map((feed) => <link rel="alternate" type="application/rss+xml" title={`Amrit Ghimire: ${feed.name}`} href={feed.rss} />)}
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a href="/" aria-current={pathname === '/' ? 'page' : undefined}>Amrit Ghimire, Ranjit</a>
+      <nav aria-label="Main">
+        {sections.map(({ name, url }) => <a href={url} aria-current={section === url ? 'true' : undefined}>{name}</a>)}
+        <a class="search" href="/search/" aria-label="Search" aria-current={section === '/search/' ? 'page' : undefined}>
+          <span>Search</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <circle cx="7.5" cy="7.5" r="5.5"></circle>
+            <path d="m11.6 11.6 5 5"></path>
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer>
+      <form action={feeds[0].email} method="post" target="_blank">
+        <h2>New posts by email</h2>
+        <label for="email">Your email</label>
+        <input id="email" type="email" name="email" required autocomplete="email" />
+        <div class="choices">
+          {feeds.map((feed) => <button type="submit" formaction={feed.email}>{feed.button}</button>)}
+        </div>
+        <p class="soft">Sent by <a href="https://follow.it">follow.it</a>, which opens in a new tab.</p>
+      </form>
+      <ul aria-label="Contact">
+        <li><a href={personal.website.email}>Email</a></li>
+        <li><a href={personal.website.github}>GitHub</a></li>
+        <li><a href={personal.website.linkedin}>LinkedIn</a></li>
+      </ul>
+      <ul aria-label="App help">
+        {apps.map(({ name, url }) => <li><a href={`${url}#help`}>{name} help</a></li>)}
+      </ul>
+      <ul aria-label="RSS feeds">
+        {feeds.map((feed) => <li><a href={feed.rss}>{feed.name} RSS</a></li>)}
+      </ul>
+      <ul aria-label="Policies">
+        {legacyPages.filter(({ name }) => name).map(({ name, url }) => <li><a href={url}>{name}</a></li>)}
+      </ul>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .skip {
+    position: absolute;
+    top: 0.5rem;
+    transform: translateY(-200%);
+  }
+
+  .skip:focus {
+    transform: none;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 1.5rem;
+    padding-block: 1.5rem;
+    font-size: var(--size-small);
+  }
+
+  nav {
+    display: flex;
+    gap: clamp(1rem, 2.5vw, 2rem);
+  }
+
+  header a {
+    padding-block: 0.625rem;
+    outline-offset: 0;
+    text-decoration: none;
+  }
+
+  header a:hover,
+  nav a[aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+
+  .search svg {
+    display: none;
+    vertical-align: -0.2em;
+  }
+
+  .search[aria-current] svg {
+    border-bottom: 1px solid;
+  }
+
+  footer {
+    display: grid;
+    grid-template-columns: 1.6fr repeat(4, auto);
+    gap: 2.5rem clamp(1.5rem, 3.5vw, 4rem);
+    margin-top: clamp(4rem, 9vw, 7rem);
+    padding-block: 2rem 3.5rem;
+    border-top: 1px solid var(--ink);
+    font-size: var(--size-small);
+  }
+
+  form {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 26rem;
+  }
+
+  h2 {
+    font-size: var(--size-entry);
+  }
+
+  label {
+    margin-bottom: -0.5rem;
+  }
+
+  .choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  footer li a {
+    display: inline-block;
+    padding-block: 0.25rem;
+  }
+
+  @media (max-width: 30rem) {
+    header {
+      gap: 0 0.375rem;
+      font-size: 0.9375rem;
+    }
+
+    header a {
+      padding-block: 0.75rem;
+    }
+
+    nav {
+      gap: clamp(0.4rem, 8vw - 1.4rem, 1rem);
+    }
+
+    .search {
+      margin: 0 -0.8125rem 0 -0.4rem;
+      padding-inline: 0.8125rem;
+    }
+
+    .search span {
+      display: none;
+    }
+
+    .search svg {
+      display: inline;
+    }
+  }
+
+  @media (max-width: 23rem) {
+    header {
+      font-size: 0.875rem;
+    }
+  }
+
+  @media (max-width: 60rem) {
+    footer {
+      grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+    }
+
+    form {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

@@ -1,0 +1,22 @@
+{
+  "name": "amritghimire.com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test tests/site.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/tiro-devanagari-hindi": "^5.3.1",
+    "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.20.8",
+    "pagefind": "^1.6.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,113 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { imageMetadata } from 'astro/assets/utils';
+import { readFile } from 'node:fs/promises';
+import { apps } from '../../apps';
+import Entries from '../../components/Entries.astro';
+import Row from '../../components/Row.astro';
+import Base from '../../layouts/Base.astro';
+import { posts, toEntry } from '../../posts';
+
+export const getStaticPaths = (() => apps.map((app) => ({ params: { app: app.tag }, props: { app } }))) satisfies GetStaticPaths;
+
+const { app } = Astro.props;
+const guides = posts.filter((post) => post.tags.includes(app.tag) && post.url !== app.support.url);
+const screens = await Promise.all(
+  app.screens.map(async ({ file, caption }) => {
+    const src = `/img/apps/${app.tag}/${file}.webp`;
+    const { width, height } = await imageMetadata(await readFile(`public${src}`), src);
+    return { src, width, height, caption };
+  }),
+);
+---
+
+<Base title={`${app.name}, an app for ${app.platforms} | Amrit Ghimire`} description={app.about} section="/apps/">
+  <article data-pagefind-body data-pagefind-meta="lang:en">
+    <Row title={app.name} main>
+      <Fragment slot="side">{app.platforms}</Fragment>
+      <p>{app.about}</p>
+      <p class="links lead"><a href={app.store}>Get {app.name} on the App Store</a></p>
+    </Row>
+
+    <Row title="On iPhone">
+      <ul class="screens" tabindex="0" aria-label={`${app.name} on iPhone`}>
+        {
+          screens.map(({ caption, ...image }) => (
+            <li>
+              <figure>
+                <img {...image} alt="" />
+                <figcaption>{caption}</figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </Row>
+
+    <Row title="What it does">
+      <ul class="lines">
+        {app.features.map((feature) => <li>{feature}</li>)}
+      </ul>
+      {app.notes.map((note) => <p class="soft note">{note}</p>)}
+    </Row>
+
+    <Row title="Help" id="help">
+      <ul class="lines">
+        <li><a href={app.support.url}>{app.support.title}</a></li>
+        <li>Email <a href={`mailto:${app.email}`}>{app.email}</a></li>
+        {app.policies.map(({ title, url }) => <li><a href={url}>{title}</a></li>)}
+      </ul>
+    </Row>
+  </article>
+
+  {
+    guides.length > 0 && (
+      <Row title="Guides" strong>
+        <Entries items={guides.map(toEntry)} />
+      </Row>
+    )
+  }
+</Base>
+
+<style>
+  .screens {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 1.75rem);
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 9% / 4.2%;
+  }
+
+  figcaption {
+    margin-top: 0.625rem;
+    font-size: var(--size-small);
+    line-height: 1.35;
+  }
+
+  .note {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 40rem) {
+    .screens {
+      grid-template-columns: repeat(3, 62vw);
+      margin-right: calc(-1 * var(--margin));
+      padding-right: var(--margin);
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+    }
+
+    .screens li {
+      scroll-snap-align: start;
+    }
+  }
+</style>

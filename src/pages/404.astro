@@ -1,0 +1,35 @@
+---
+import Row from '../components/Row.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Page not found | Amrit Ghimire" description="There is no page at this address.">
+  <Row title="Page not found" main>
+    <p>There is no page at this address. It may be old, or have a typing mistake.</p>
+    <form role="search" action="/search/">
+      <label for="q">Search for it, in English or Nepali</label>
+      <input id="q" type="search" name="q" required autocomplete="off" />
+      <button type="submit">Search</button>
+    </form>
+    <p>Or start from <a href="/apps/">apps</a>, <a href="/posts/">writing</a> or <a href="/about/">about</a>.</p>
+  </Row>
+</Base>
+
+<!-- The old sitemap listed /category/Tech/ and similar, and every address here is lowercase. -->
+<script is:inline>
+  const lower = location.pathname.toLowerCase();
+  if (lower !== location.pathname) location.replace(lower + location.search + location.hash);
+</script>
+
+<style>
+  form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.25rem 0.5rem;
+    margin-block: 1.5rem;
+  }
+
+  label {
+    grid-column: 1 / -1;
+  }
+</style>

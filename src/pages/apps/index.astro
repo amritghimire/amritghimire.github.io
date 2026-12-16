@@ -1,0 +1,24 @@
+---
+import { apps } from '../../apps';
+import Row from '../../components/Row.astro';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="Apps | Amrit Ghimire" description="Finrup, BizNava and Biblioform: apps for iPhone, iPad and Mac by Amrit Ghimire." section="/apps/">
+  <Row title="Apps" main>
+    <p>These are my own apps. Each one has its own page, with help and a way to reach me.</p>
+  </Row>
+
+  {
+    apps.map(({ name, url, about, platforms, support, store }) => (
+      <Row title={name} url={url}>
+        <Fragment slot="side">{platforms}</Fragment>
+        <p>{about}</p>
+        <p class="links">
+          <a href={store} aria-label={`Get ${name} on the App Store`}>App Store</a>
+          <a href={support.url}>{support.title}</a>
+        </p>
+      </Row>
+    ))
+  }
+</Base>

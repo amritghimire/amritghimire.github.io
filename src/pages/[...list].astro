@@ -1,0 +1,80 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Entries from '../components/Entries.astro';
+import Row from '../components/Row.astro';
+import Base from '../layouts/Base.astro';
+import { categories, posts, tagName, toEntry } from '../posts';
+
+export const getStaticPaths = (() => {
+  const pageSize = 20;
+  const tags = [...new Set(posts.flatMap((post) => post.tags))];
+  const lists = [
+    { path: 'posts', title: 'Writing', items: posts },
+    ...categories.map(({ id, name }) => ({
+      path: `category/${id}`,
+      title: name,
+      items: posts.filter((post) => post.category === id),
+    })),
+    ...tags.map((tag) => ({
+      path: `tag/${tag}`,
+      title: `Posts about ${tagName(tag)}`,
+      items: posts.filter((post) => post.tags.includes(tag)),
+    })),
+  ];
+
+  return lists.flatMap(({ path, title, items }) => {
+    const pages = Math.ceil(items.length / pageSize);
+    return Array.from({ length: pages }, (_, index) => ({
+      params: { list: index ? `${path}/page/${index + 1}` : path },
+      props: { path, title, pages, page: index + 1, items: items.slice(index * pageSize, (index + 1) * pageSize) },
+    }));
+  });
+}) satisfies GetStaticPaths;
+
+const { path, title, pages, page, items } = Astro.props;
+const pageUrl = (number: number) => (number === 1 ? `/${path}/` : `/${path}/page/${number}/`);
+const years = [...new Set(items.map((post) => post.year))];
+const filters = [{ name: 'All', url: '/posts/' }, ...categories.map(({ id, tab }) => ({ name: tab, url: `/category/${id}/` }))];
+---
+
+<Base
+  title={`${title}${page > 1 ? `, page ${page}` : ''} | Amrit Ghimire`}
+  description={`${title} by Amrit Ghimire, newest first.`}
+  section="/posts/"
+>
+  <Row title={title} main>
+    <nav class="links" aria-label="Kinds of writing">
+      {filters.map(({ name, url }) => <a href={url} aria-current={url === `/${path}/` ? 'page' : undefined}>{name}</a>)}
+    </nav>
+  </Row>
+
+  {
+    years.map((year) => (
+      <Row title={year}>
+        <Entries items={items.filter((post) => post.year === year).map(toEntry)} />
+      </Row>
+    ))
+  }
+
+  {
+    pages > 1 && (
+      <nav class="links pages" aria-label="Pages">
+        {page > 1 && <a href={pageUrl(page - 1)} rel="prev">Newer</a>}
+        <span class="soft">Page {page} of {pages}</span>
+        {page < pages && <a href={pageUrl(page + 1)} rel="next">Older</a>}
+      </nav>
+    )
+  }
+</Base>
+
+<style>
+  .links a[aria-current] {
+    font-style: italic;
+    text-decoration: none;
+  }
+
+  .pages {
+    padding-top: 1.125rem;
+    border-top: 1px solid var(--ink);
+  }
+</style>

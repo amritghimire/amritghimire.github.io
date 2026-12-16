@@ -1,0 +1,141 @@
+---
+import personal from '../../contents/personal.json';
+import Base from '../layouts/Base.astro';
+import Entries from '../components/Entries.astro';
+import Row from '../components/Row.astro';
+import { apps } from '../apps';
+import { categories, posts, toEntry } from '../posts';
+import { jobs, openSource } from '../work';
+
+const writing = categories.flatMap(({ id }) => posts.find((post) => post.category === id) ?? []);
+---
+
+<Base
+  title="Amrit Ghimire, software engineer"
+  description="Amrit Ghimire is a software engineer who works on backend systems and makes the apps Finrup, BizNava and Biblioform."
+>
+  <svg class="duotone" width="0" height="0" aria-hidden="true">
+    <filter id="ink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.086 0.312 0.598 0.801 0.839" />
+        <feFuncG type="table" tableValues="0.161 0.381 0.659 0.857 0.894" />
+        <feFuncB type="table" tableValues="0.290 0.480 0.722 0.893 0.925" />
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <div class="greeting">
+    <div class="letter">
+      <h1>Hello, I’m Amrit.</h1>{' '}
+      <p>
+        I’m a software engineer, mostly on the backend. I also make apps of my own, and dabble a little in literature.{' '}
+        <a href={personal.website.email}>Write to me</a>, or read <a href="/about/">more about my work</a>.
+      </p>
+    </div>
+    <img src="/img/amrit.webp" alt="Amrit Ghimire, smiling" width="560" height="315" />
+  </div>
+
+  {
+    jobs.map(({ company, role, work, dates }) => (
+      <Row title={company}>
+        <Fragment slot="side">{dates}</Fragment>
+        <p>{role}</p>
+        <p class="soft">{work}</p>
+      </Row>
+    ))
+  }
+
+  <div class="own">
+    <section>
+      <h2>My own apps</h2>
+      <Entries items={apps.map(({ name, url, summary, platforms }) => ({ title: name, url, note: `${summary}. For ${platforms}.` }))} />
+      <a class="all" href="/apps/">About the apps</a>
+    </section>
+
+    <section>
+      <h2>Open source</h2>
+      <Entries items={openSource.slice(0, 2)} />
+      <a class="all" href="/about/">All projects</a>
+    </section>
+
+    <section>
+      <h2>Writing</h2>
+      <Entries items={writing.map(toEntry)} />
+      <a class="all" href="/posts/">All writing</a>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .duotone {
+    position: absolute;
+  }
+
+  .greeting {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: clamp(1.5rem, 5vw, 5rem);
+    padding-block: clamp(1rem, 2.5vw, 2rem) clamp(2.5rem, 4.5vw, 3.75rem);
+  }
+
+  .letter {
+    max-width: 34em;
+    font-size: var(--size-letter);
+    text-wrap: pretty;
+  }
+
+  .letter > * {
+    display: inline;
+  }
+
+  img {
+    width: var(--portrait);
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: left;
+    filter: url(#ink);
+  }
+
+  .own {
+    --size-entry: var(--size-body);
+    --gap: clamp(1.5rem, 3vw, 3rem);
+    display: grid;
+    grid-template-columns: calc((100% - 2 * var(--gap) - var(--portrait)) * 5 / 12) 1fr 1fr;
+    gap: 2.75rem var(--gap);
+    margin-top: clamp(2.5rem, 4.5vw, 3.75rem);
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--ink);
+  }
+
+  h2 {
+    margin-bottom: 1rem;
+    font-size: var(--size-letter);
+    line-height: 1.2;
+  }
+
+  .all {
+    display: inline-block;
+    margin-top: 1.25rem;
+    font-size: var(--size-small);
+    font-style: italic;
+  }
+
+  @media (max-width: 52rem) {
+    .own {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 30rem) {
+    .greeting {
+      grid-template-columns: 1fr;
+    }
+
+    .greeting img {
+      order: -1;
+    }
+  }
+</style>

@@ -1,0 +1,107 @@
+---
+import Row from '../components/Row.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Search | Amrit Ghimire" description="Search posts, poems and apps by Amrit Ghimire." section="/search/">
+  <Row title="Search" main>
+    <form role="search" action="/search/">
+      <label for="q">Words to find, in English or Nepali</label>
+      <input id="q" type="search" name="q" autocomplete="off" />
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="results"></ul>
+    <noscript>Search needs JavaScript. You can still browse <a href="/posts/">all writing</a>.</noscript>
+  </Row>
+</Base>
+
+<script is:inline type="module">
+  const input = document.querySelector('#q');
+  const status = document.querySelector('#status');
+  const list = document.querySelector('#results');
+  let engine;
+
+  async function search() {
+    const query = input.value.trim();
+    history.replaceState(null, '', query ? `?q=${encodeURIComponent(query)}` : location.pathname);
+    if (!query) {
+      status.textContent = '';
+      list.replaceChildren();
+      return;
+    }
+    try {
+      engine ??= await import('/pagefind/pagefind.js');
+      const found = await engine.debouncedSearch(query, {}, 200);
+      if (!found) return;
+      const pages = await Promise.all(found.results.slice(0, 20).map((result) => result.data()));
+      if (query !== input.value.trim()) return;
+      list.replaceChildren(
+        ...pages.map(({ url, meta, excerpt }) => {
+          const item = document.createElement('li');
+          const link = document.createElement('a');
+          const text = document.createElement('p');
+          link.href = url;
+          link.textContent = meta.title;
+          link.lang = text.lang = meta.lang;
+          text.innerHTML = excerpt;
+          item.append(link, text);
+          return item;
+        }),
+      );
+      if (pages.length) {
+        const total = found.results.length;
+        status.textContent = total > 20 ? `The closest 20 of ${total} results` : `${total} ${total === 1 ? 'result' : 'results'}`;
+      } else {
+        status.innerHTML = 'Nothing matches that. Try another word, or browse <a href="/posts/">all writing</a>.';
+      }
+    } catch {
+      engine = undefined;
+      list.replaceChildren();
+      status.innerHTML = 'Search didn’t load. Try again, or browse <a href="/posts/">all writing</a>.';
+    }
+  }
+
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  input.addEventListener('input', search);
+  input.form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    search();
+  });
+  search();
+  input.focus();
+</script>
+
+<style>
+  input::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    margin-top: 1.5rem;
+  }
+
+  ul :global(li) {
+    margin-top: 1.5rem;
+  }
+
+  ul :global(a) {
+    font-size: var(--size-entry);
+  }
+
+  ul :global(p) {
+    color: var(--ink-soft);
+    font-size: var(--size-small);
+  }
+
+  ul :global(mark) {
+    background: none;
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+</style>
